@@ -1,0 +1,346 @@
+{
+ "updated": "2026-12-26T04:37:13+00:00",
+ "items": [
+  {
+   "id": "ed-2026-12-eu-tager-stilling-til-nye-sanktioner-mod",
+   "date": "2026-12",
+   "approx": true,
+   "w": 2,
+   "title": "EU tager stilling til nye sanktioner mod Iran efter cyberangreb i Frankrig",
+   "kind": "forhandling",
+   "place": "Bruxelles",
+   "why": "Frankrig giver Iran skylden for cyberangreb mod køleanlæg i franske supermarkeder i oktober og siger, at den venter EU-sanktioner i december.",
+   "link": "https://www.bt.dk/udland/eu-forbereder-sanktioner-mod-iran-efter-cyberangreb-i-frankrig?referrer=RSS",
+   "ids": [
+    "fbccbfd433c0f02c"
+   ],
+   "at": "2026-11-17T15:15:51+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-groenland-og-usa-holder-foerste-moede-un",
+   "date": "2026-12",
+   "approx": true,
+   "w": 3,
+   "title": "Grønland og USA holder første møde under forsvarsaftalen",
+   "kind": "forhandling",
+   "place": "Grønland",
+   "why": "Aftalen, som Folketinget har godkendt, udvider USA's militære tilstedeværelse i Grønland; den er trådt i kraft.",
+   "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-udenrigsminister-usa-aftalen-er-traadt-i-kraft-og-arbejdet-begynder-i-naeste-maaned",
+   "ids": [
+    "16355c3db46cacd4",
+    "789c87da851e533f"
+   ],
+   "at": "2026-11-21T04:18:29+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-usa-beslutter-om-en-permanent-militaerba",
+   "date": "2026-12",
+   "approx": true,
+   "w": 3,
+   "title": "USA beslutter om en permanent militærbase i Polen",
+   "kind": "frist",
+   "place": "Polen",
+   "why": "Polens forsvarsminister siger, at Pentagon har givet grønt lys, og at beslutningen falder i starten af december.",
+   "link": "https://tass.com/world/2215755",
+   "ids": [
+    "21c3f96480653f03",
+    "3eff576b7a2a47bf"
+   ],
+   "at": "2026-11-11T07:47:36+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-24-den-foerste-af-tre-aftalte-vaabenhviler",
+   "date": "2026-12-24",
+   "w": 3,
+   "title": "Den første af tre aftalte våbenhviler mellem Rusland og Ukraine begynder",
+   "kind": "andet",
+   "place": "Rusland / Ukraine",
+   "why": "Zelenskyj har bekræftet våbenhviler fra 24. december, 31. december og 6. januar; Rusland siger, at de også gælder Sortehavet.",
+   "link": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+   "ids": [
+    "b86ad47831a6764d",
+    "a7fc7f12872dec21"
+   ],
+   "at": "2026-12-19T04:38:45+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-25-bahrain-soeger-afstemning-i-sikkerhedsra",
+   "date": "2026-12-25",
+   "w": 2,
+   "title": "Bahrain søger afstemning i Sikkerhedsrådet om revideret Hormuz-resolution",
+   "kind": "forhandling",
+   "place": "New York",
+   "why": "Resolutionen handler om skibsfarten gennem Hormuzstrædet under konflikten mellem USA og Iran.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3lSa2pSdl81LWJGZFFrTDVXYnF2cWVNNTd0R0RyUGFvUkRJZUdNZUxQcE5lXzlhdExUemlwU1FLb2duMkJLUjNEQXA0SWtyRlAzYks3WHVZWmZqOGdVUWhxRUlld3JEREwxb3pubW51a0ZXbVNib29SZTFxSndMbWhxS3lwSlFXRWlET1pFbkEtU282QkZZ?oc=5",
+   "ids": [
+    "7b77d2acf3eb4efe"
+   ],
+   "at": "2026-12-24T04:38:05+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-27-praesidentvalg-i-serbien",
+   "date": "2026-12-27",
+   "title": "Præsidentvalg i Serbien",
+   "kind": "valg",
+   "place": "Serbien",
+   "why": "Den fungerende præsident har udskrevet valget; Serbien står mellem EU og Rusland.",
+   "link": "https://tass.com/world/2223097",
+   "ids": [
+    "9119c526dd4487a2"
+   ],
+   "at": "2026-11-23T04:48:06+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2026-12-31-fn-styrken-unifil-s-mandat-i-sydlibanon",
+   "date": "2026-12-31",
+   "w": 2,
+   "title": "FN-styrken UNIFIL's mandat i Sydlibanon udløber",
+   "kind": "frist",
+   "place": "Libanon",
+   "why": "Libanon beder FN om at lade fredsstyrken fortsætte efter mandatets udløb.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObE5qQXB4emVFcE9QYnZtT3o3b2s0b1BzemJ6NG1OWTI2aVlPVnhYYVJfdUpsSGhCSmQ5d3VBUzJEVWs3LXpRa0wtNUVGSmIxM0pjUzliSFVUNlZIcVMwMDhtdEhLTzdIcUZudU50Y2I2aU1rcHpmdTR1WlFKTDdyM2dxNi04dHozSV9NU2VBVHZ1VEQyZFk0SjhqV0Y0eU5rOVBHcnRUVzYyZDM0Y2swdTlJZmp2UWFsYlRPWFc1TQ?oc=5",
+   "ids": [
+    "da4c22fa72fc55bc"
+   ],
+   "at": "2026-11-29T04:49:36+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-trumps-frist-til-iran-for-en-aftale-udlo",
+   "date": "2027-01",
+   "approx": true,
+   "w": 3,
+   "title": "Trumps frist til Iran for en aftale udløber ved nytår",
+   "kind": "frist",
+   "place": "USA / Iran",
+   "why": "Trump siger, at USA vil genoptage angreb på Iran efter nytår, hvis der ikke er nogen aftale.",
+   "link": "https://www.aa.com.tr/en/americas/trump-inclined-to-resume-strikes-on-iran-after-new-year-if-no-deal-reached/4133792",
+   "ids": [
+    "df41a750c047b539",
+    "31d66198b0e62c0d",
+    "daf9e45fb1ea5587"
+   ],
+   "at": "2026-11-23T04:48:06+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-01-frist-for-usa-s-eksportkontrol-med-ai-ch",
+   "date": "2027-01-01",
+   "w": 3,
+   "title": "Frist for USA's eksportkontrol med AI-chips til Kina",
+   "kind": "frist",
+   "place": "USA / Kina",
+   "why": "Fristen 1. januar for chipeksporten er den første prøve på den forlængede handelsvåbenhvile mellem USA og Kina.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR3FtemxkZk9JcE9PNVU3SlVOdnVYcUQ1aXh5MGg4TmZEVjFtaDQ5V2FVN2ppa3VLN1BrMEg5WGRQNFBCYS1reEJvbVAzSjRUMThjX0hZQ3lRN0xxLU8yc3QtdzIwMjhNRGozS0R2UXB2akg0eEFYVEs3VVJCdWFEUWlRYXZNVlVDMDhjeDJtanpoSDhkRC1meGpvWndKd080TFVoR2hzYnZqSFBVRjNrMHR0QndQRE13bXhBQ0g4eGpSQ0xLYnM4?oc=5",
+   "ids": [
+    "e0b6d47cecc4f488",
+    "5f5aad4604ed025a"
+   ],
+   "at": "2026-12-25T04:38:02+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-01-iran-naegter-skibe-til-havne-i-israel-pa",
+   "date": "2027-01-01",
+   "w": 2,
+   "title": "Iran nægter skibe til havne i “israel” passage gennem Hormuzstrædet",
+   "kind": "frist",
+   "place": "Hormuzstrædet",
+   "why": "Irans strædemyndighed har meldt, at skibe til havne i “israel” ikke får tilladelse fra denne dag.",
+   "link": "https://t.me/WarfareAnalysis/216333",
+   "ids": [
+    "0a81838c1c6cc737"
+   ],
+   "at": "2026-12-11T04:47:55+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-01-usa-s-told-paa-biler-fra-canada-fordoble",
+   "date": "2027-01-01",
+   "title": "USA's told på biler fra Canada fordobles",
+   "kind": "frist",
+   "place": "USA / Canada",
+   "why": "Trump har truet med at fordoble tolden på canadiske biler fra 1. januar; USA's ambassadør siger, at fristen kan udskydes ved fremskridt i handelsforhandlingerne.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUi01NUEtTEpISFBoYmJUcHp0NzdiZVZyN0Y1NDgtcUp5R2paUTdVamdFUjgtWTlWS2w4Rmd3T1pxYUxhVVlXUVBwNmVZcEh2U1BNemVrbEpHN2VBVWlOWld3RFhCUnR2SHpXb2FkRnJPNWFCV0VfOTVOSTZNbklwVE5aLXZYUDJfWVVrUnNxNW4?oc=5",
+   "ids": [
+    "0f51f3ccb46398bb",
+    "b06787fc9e9b5c52",
+    "300693b108f2b921"
+   ],
+   "at": "2026-12-19T04:38:45+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-04-retssagen-mod-istanbuls-tidligere-borgme",
+   "date": "2027-01-04",
+   "w": 2,
+   "title": "Retssagen mod Istanbuls tidligere borgmester fortsætter",
+   "kind": "retssag",
+   "place": "Istanbul, Tyrkiet",
+   "why": "Sagen mod Istanbuls tidligere borgmester, oppositionens ledende skikkelse, er udsat til denne dag efter løsladelsen af otte tiltalte.",
+   "link": "https://www.dailysabah.com/politics/former-istanbul-mayors-trial-adjourned-amid-8-releases/news",
+   "ids": [
+    "5934c31e2180b4e5"
+   ],
+   "at": "2026-11-15T07:48:09+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-08-julevaabenhvilen-mellem-rusland-og-ukrai",
+   "date": "2027-01-08",
+   "w": 3,
+   "title": "Julevåbenhvilen mellem Rusland og Ukraine udløber",
+   "kind": "frist",
+   "place": "Ukraine / Rusland",
+   "why": "Våbenhvilen, som USA overvåger, gælder til 8. januar; Zelenskyj har foreslået at forlænge den, og Kreml siger, at der ikke er drøftelser om det.",
+   "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-proposes-extension-of-russia-ukraine-ceasefire-beyond-jan-8-report/4169593",
+   "ids": [
+    "84d4f27e5d3cd50d",
+    "40380fddca71181d"
+   ],
+   "at": "2026-12-25T04:38:02+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-01-15-usa-s-driftslicens-til-serbiens-oliesels",
+   "date": "2027-01-15",
+   "w": 2,
+   "title": "USA's driftslicens til Serbiens olieselskab NIS udløber",
+   "kind": "frist",
+   "place": "Serbien",
+   "why": "USA's finansministerium har forlænget licensen under sanktionerne til 15. januar.",
+   "link": "https://tass.com/economy/2233827",
+   "ids": [
+    "cc76664b97827cf7"
+   ],
+   "at": "2026-12-13T04:37:20+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-02-11-valg-i-sydsudan",
+   "date": "2027-02-11",
+   "title": "Valg i Sydsudan",
+   "kind": "valg",
+   "place": "Sydsudan",
+   "why": "Valgkommissionen har udskudt det længe ventede valg igen og sat denne dato.",
+   "link": "https://www.aa.com.tr/en/africa/south-sudan-s-long-awaited-elections-delayed-again-as-nec-sets-feb-11-2027-poll-date/4125040",
+   "ids": [
+    "7bb98e9f0db33457"
+   ],
+   "at": "2026-11-14T15:46:47+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-02-12-fn-s-sanktioner-mod-sudan-udloeber-efter",
+   "date": "2027-02-12",
+   "w": 2,
+   "title": "FN's sanktioner mod Sudan udløber efter to måneders forlængelse",
+   "kind": "frist",
+   "place": "New York",
+   "why": "Sikkerhedsrådet forlængede sanktionerne mod Sudan med kun to måneder.",
+   "link": "https://newsaf.cgtn.com/news/2026-12-12/UN-Security-Council-extends-Sudan-sanctions-by-two-months-1SOCYPVbsly/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "ids": [
+    "97d7a6d214389172"
+   ],
+   "at": "2026-12-14T04:36:21+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-02-15-usa-s-frist-for-somaliske-flygtninge-til",
+   "date": "2027-02-15",
+   "w": 2,
+   "title": "USA's frist for somaliske flygtninge til at forlade landet",
+   "kind": "frist",
+   "place": "USA",
+   "why": "USA har meddelt, at alle somaliske flygtninge skal forlade landet senest 15. februar eller udvises.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "ids": [
+    "9afa1bd91fefa0b8"
+   ],
+   "at": "2026-12-25T04:38:02+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-02-25-ekstraordinaert-praesidentvalg-i-mongoli",
+   "date": "2027-02-25",
+   "title": "Ekstraordinært præsidentvalg i Mongoliet",
+   "kind": "valg",
+   "place": "Mongoliet",
+   "why": "Valget følger præsidentens afgang; Mongoliet ligger mellem Rusland og Kina.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUZYWkE5eXA4ZWN1Q0VBV2tZckZvSDdSRUNhOWs3eUFORjZzUGkwSzkxVmhWRkRlMlc3SFE3MUUzQWlESzZ6WWFMcnlvbFNMaUVibmduWGtqMTh2bFZQR2plRTJLbEZfMW5zZktUVml3U0VRckNRNEtTczZuSWdJd3JFc2lpY0c0dlRHSg?oc=5",
+   "ids": [
+    "276b43c8ae5006a0"
+   ],
+   "at": "2026-12-06T04:47:07+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-04-07-usa-s-sanktioner-mod-den-internationale",
+   "date": "2027-04-07",
+   "w": 2,
+   "title": "USA's sanktioner mod Den Internationale Straffedomstol træder i kraft",
+   "kind": "frist",
+   "place": "Haag, Nederlandene",
+   "why": "Sanktionerne kan afskære domstolen fra finansielle og teknologiske tjenester.",
+   "link": "https://t.me/almayadeenenglish/27317",
+   "ids": [
+    "e1162c03d33e539f"
+   ],
+   "at": "2026-12-08T04:48:34+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-04-15-israels-frist-for-hamas-afvaebning-udloe",
+   "date": "2027-04-15",
+   "w": 2,
+   "title": "“israels” frist for Hamas' afvæbning udløber",
+   "kind": "frist",
+   "place": "Gaza",
+   "why": "Fristen står i “israels” krav om Hamas' afvæbning under USA's Gaza-plan.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoRGNmYU9kdzlPNjY5QTBjX0NFX1hfbjhENmJueHo3eXk5ZGFHYXFrSjFteXJqbFN0dnJwMkROeHFZWDEtTjhUczQycXZDZTNIWWJGNC1weHUxQm5qaVpISVhicXFmU1d4dzZEY2I1amhnRGVFWHU5RXFvV3hMZDA?oc=5",
+   "ids": [
+    "c7f479e12ef91120"
+   ],
+   "at": "2026-12-26T04:37:13+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-06-usa-s-frist-for-irak-til-at-afvaebne-de",
+   "date": "2027-06",
+   "approx": true,
+   "w": 2,
+   "title": "USA's frist for Irak til at afvæbne de væbnede grupper udløber",
+   "kind": "frist",
+   "place": "Irak",
+   "why": "Ifølge Farhad Atrushi har USA sat fristen og truet med sanktioner, hvis grupperne ikke er afvæbnet.",
+   "link": "https://www.kurdistan24.net/en/story/948943/us-gives-iraq-until-june-2027-to-disarm-armed-groups-or-face-sanctions-farhad-atrushi",
+   "ids": [
+    "fd499c416e670f64"
+   ],
+   "at": "2026-10-28T07:42:13+00:00",
+   "src": "ed"
+  },
+  {
+   "id": "ed-2027-07-10-den-forlaengede-handelsvaabenhvile-melle",
+   "date": "2027-07-10",
+   "w": 3,
+   "title": "Den forlængede handelsvåbenhvile mellem USA og Kina udløber",
+   "kind": "frist",
+   "place": "USA / Kina",
+   "why": "USA og Kina har forlænget Kuala Lumpur-aftalen fra 10. januar til 10. juli 2027.",
+   "link": "https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "ids": [
+    "cf38087f9d9df9d6",
+    "5f5aad4604ed025a"
+   ],
+   "at": "2026-12-25T04:38:02+00:00",
+   "src": "ed"
+  }
+ ]
+}
