@@ -1,0 +1,2393 @@
+{
+ "at": "2027-01-02T04:37:39+00:00",
+ "verdict": "Radaren fangede krigens udbrud – USA's og “israels” angreb på Iran og Irans missiler – men Live fyldtes af sirener, dubletter, analyser og QudsN-linjer, mens krigens politiske trin lå ude. Tungest af det oversete: Irans Operation Fajr mod amerikanske baser, Trumps krav om sejr uden aftale, USA's pres mod Teheran-topmødet, angrebene på PMF i Irak og Saudi-Arabiens forsøg på at stoppe Trump.",
+ "misses": [
+  {
+   "id": "7b6b26edc2123f5f",
+   "title": "Irans hær: Operation Fajr rettet mod amerikanske militærbaser i hele regionen",
+   "source": "Clash Report",
+   "why": "Irans hær angriber amerikanske baser i hele regionen (Operation Fajr) – krig mellem Iran og den ledende stat",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "5331efd0265dcf51",
+   "title": "Trump til New York Times: Jeg vil have sejr og har ingen aftale med Iran",
+   "source": "Clash Report",
+   "why": "Trump til NYT: vil have sejr, ingen aftale med Iran; til Fox: en lang kampagne – USA's krigsmål",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "780f3eaeb40fe818",
+   "title": "New York Times: Trumps embedsmænd skrev til Iran i december for at få direkte forhandlinger",
+   "source": "New York Times",
+   "why": "NYT: Trumps folk skrev til Iran i december om direkte forhandlinger – USA's kanal før angrebet",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "85397031c17e0abc",
+   "title": "USA presser muslimske mæglerlande til at droppe topmødet i Teheran søndag",
+   "source": "Breakingthenews.net",
+   "why": "USA presser de muslimske mæglerlande til at droppe søndagens topmøde i Teheran",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "1847300ff4ee1abb",
+   "title": "Trump afklassificerer følsomme efterretninger om Iran",
+   "source": "New York Times",
+   "why": "Trump afklassificerer efterretninger om Iran som begrundelse for angrebet (også fentanyl-påstanden)",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "4f5893bf409d34db",
+   "title": "USA: 323 fartøjer omdirigeret og 17 sat ud af drift under flådeblokaden af Iran i 2026",
+   "source": "Anadolu",
+   "why": "USA: 323 fartøjer omdirigeret og 17 sat ud af drift under blokaden af Iran i 2026; Centcom har 20 krigsskibe",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "b4f6cca08705db7e",
+   "title": "Det Hvide Hus' stabschef: Iran har gjort en stor indsats for at dræbe amerikanske embedsmænd",
+   "source": "Times of Israel",
+   "why": "Det Hvide Hus' stabschef: Iran har planlagt drab på amerikanske embedsmænd – USA's begrundelse",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "425bacc35fac8a2d",
+   "title": "New York Times: Saudi-Arabiens de facto-leder forsøgte at stoppe Trumps nye angreb på Iran",
+   "source": "New York Times",
+   "why": "Saudi-Arabiens de facto-leder forsøgte at stoppe Trumps genoptagne angreb – Golfstaternes stilling",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e4ed3e44a806cbc7",
+   "title": "Trump truer Iran: Angreb på regionens energi vil blive besvaret mod Irans energi og infrastruktur",
+   "source": "Clash Report",
+   "why": "Trump truer Irans energi- og infrastruktur, hvis Iran angriber regionens energi",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "2d6f82e51bc672c3",
+   "title": "Eisenkot varsler mulighed for langvarig indsats mod Iran",
+   "source": "BT",
+   "why": "Eisenkot varsler langvarig indsats mod Iran; talte med Trump før angrebet (Axios)",
+   "tier": 4,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "063598fb625f966c",
+   "title": "Downing Street: Burnham bad Trump overveje alle alternativer til at genoptage krigen mod Iran",
+   "source": "Middle East Eye",
+   "why": "Burnham bad Trump overveje alle alternativer til krig – Storbritannien over for USA",
+   "tier": 3,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "975142c14badc3f4",
+   "title": "Burnham og Eisenkot lover et tættere samarbejde mellem Storbritannien og “israel”",
+   "source": "Middle East Eye",
+   "why": "Burnham og Eisenkot lover tættere britisk-“israelsk” samarbejde",
+   "tier": 3,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e6503fae46e67da8",
+   "title": "Iran kræver hastemøde i FN's Sikkerhedsråd efter de amerikansk-“israelske” angreb",
+   "source": "TASS",
+   "why": "Iran kræver hastemøde i FN's Sikkerhedsråd efter angrebene",
+   "tier": 7,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "762e0303d08c0d9a",
+   "title": "Irak melder om angreb på PMF's hovedkvarter og tre andre steder",
+   "source": "Middle East Eye",
+   "why": "Angreb på PMF's hovedkvarter og baser i Irak, også i Bagdads grønne zone; Iraks premierminister fordømmer",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "f80535e37c9d2596",
+   "title": "Clash Report: Iran-støttede styrker angriber USA's ambassade i Bagdad",
+   "source": "Clash Report",
+   "why": "Iran-støttede styrker angriber USA's ambassade i Bagdad – krigen spreder sig til Irak",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "40c5d96c896a38c7",
+   "title": "Iran strammer kontrollen med Hormuzstrædet og advarer skibe mod uautoriserede ruter",
+   "source": "Middle East Monitor",
+   "why": "Iran strammer kontrollen med Hormuzstrædet og advarer skibe mod uautoriserede ruter",
+   "tier": 9,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "22736a6d67410e26",
+   "title": "Iran afviser at have sendt våben og droner til Cuba efter USA's krav",
+   "source": "Times of Israel",
+   "why": "Iran afviser USA's påstand om våben og droner til Cuba – fem medier",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "7beb3d46506732a9",
+   "title": "USA stiller militærudstyr op til mulige nye angreb på Cuba",
+   "source": "Anadolu",
+   "why": "USA stiller militærudstyr op til flere angreb på Cuba; Trump udelukker ikke landtropper",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "f137dee4a3f44203",
+   "title": "Axios: Justitsministeriet planlægger antikommunistisk Cuba-jagt centreret i Sydflorida",
+   "source": "Axios",
+   "why": "Justitsministeriet planlægger antikommunistisk jagt på Cuba-sympatisører i Florida",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "11746149cf66c904",
+   "title": "USA forsvarer angrebet på Cuba i FN's Sikkerhedsråd – mødet ender uden handling",
+   "source": "immigration-analytics.com",
+   "why": "USA forsvarer angrebet på Cuba i Sikkerhedsrådet; mødet endte uden handling",
+   "tier": 7,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bda693d54527b700",
+   "title": "Kina lover fortsat energibistand til Cuba",
+   "source": "Anadolu",
+   "why": "Kina lover fortsat energibistand til Cuba – Kina over for USA i Cuba-krigen",
+   "tier": 1,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "a7f23c75b1cc4fd7",
+   "title": "Trump vil overveje at give Tyrkiet F-35-fly og siger, at USA vil ophæve sanktionerne",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "why": "Trump vil overveje F-35 til Tyrkiet og ophæve sanktionerne",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "56ac824caf7ea824",
+   "title": "USA's chipgrænser over for Kina bliver lov",
+   "source": "Reuters",
+   "why": "USA's chipgrænser mod Kina bliver lov – handelsstrid mellem USA og Kina",
+   "tier": 1,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "1e0232eebcdce566",
+   "title": "USA's Senat går med stort flertal videre med Graham-loven om sanktioner mod Rusland",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "why": "Senatet går videre med Graham-loven om sanktioner mod Rusland",
+   "tier": 1,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "267b01bbfb8166d6",
+   "title": "Taipei afviser Trumps udsagn om, at Taiwan hører under Kina",
+   "source": "الجزيرة",
+   "why": "Taipei afviser Trumps udsagn om Taiwans tilhørsforhold til Kina",
+   "tier": 1,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "544aa7d177b13013",
+   "title": "Rusland vil tage højde for Frankrigs mulige brug af hollandske luftbaser til atomafskrækkelse",
+   "source": "TASS",
+   "why": "Rusland vil tage højde for Frankrigs mulige brug af hollandske baser til atomafskrækkelse; advarer Holland",
+   "tier": 3,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "fff6ecaf9538f787",
+   "title": "Luftalarmerne lyder i Ukraine minutter efter våbenhviles udløb",
+   "source": "BT",
+   "why": "Nytårsvåbenhvilen mellem Rusland og Ukraine udløbet; luftalarmer straks efter",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "98dbca710702e651",
+   "title": "“israelske” styrker skyder mod landbrugsjord og rykker frem med kampvogne i det sydøstlige Syrien",
+   "source": "Anadolu",
+   "why": "“israelske” kampvogne rykker frem i det sydøstlige Syrien – fire medier",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "fb3773b141c9ff91",
+   "title": "FN's fredsbevarende styrker begynder at trække sig ud af Sydlibanon efter næsten 50 år",
+   "source": "Middle East Eye",
+   "why": "UNIFIL begynder tilbagetrækningen fra Sydlibanon; Guterres kræver “israels” tilbagetrækning",
+   "tier": 7,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "b2e6f5001c51119d",
+   "title": "USA gentager kravet om at opløse de væbnede grupper i Irak",
+   "source": "Shafaq News",
+   "why": "USA gentager kravet om at opløse militserne i Irak; premierministerens brud med Shia-alliancen om afvæbning",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "706f1e5dd9ee4c92",
+   "title": "Palæstinensisk vicepræsident kritiserer Fredsrådet for manglende resultater",
+   "source": "WAFA",
+   "why": "Palæstinensisk vicepræsident kritiserer Fredsrådet for manglende resultater – USA's Gaza-plan",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "879742a509237be6",
+   "title": "Tyrkiet fængsler 18 efter nytårsrazziaer mod islamiske foreninger i Şanlıurfa",
+   "source": "Daily Islamist",
+   "why": "Tyrkiet fængsler 18 efter nytårsrazziaer mod islamiske foreninger i Şanlıurfa; Diyanet vil fortsætte kampen mod 'strukturer der udnytter religionen'",
+   "tier": 6,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "8ea23e7a10edfc47",
+   "title": "Tyrkisk politi anholder Sumud- og Palæstina-aktivisten Hüseyin Kılıç for at 'opildne til had'",
+   "source": "DOAM",
+   "why": "Tyrkisk politi anholder Sumud- og Palæstina-aktivist for 'at opildne til had'; også en ung mand ved Galata-demonstrationen",
+   "tier": 6,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bd4e120ba6def0b3",
+   "title": "Kina gør mandarin til første sprog i Xinjiang med nye regler for uighurisk",
+   "source": "Al Jazeera",
+   "why": "Kina gør mandarin til første sprog i Xinjiang – staters indgreb mod muslimer",
+   "tier": 6,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "68511e9ae5fa2b97",
+   "title": "Palæstina-protester i snesevis af byer i Marokko",
+   "source": "The New Arab",
+   "why": "Palæstina-protester i snesevis af marokkanske byer – samme bølge som Istanbul",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "3198ed6613e51133",
+   "title": "Sudans Burhan: Vi har beviser for angreb fra Etiopien",
+   "source": "The New Arab",
+   "why": "Sudans Burhan: beviser på angreb fra Etiopien; etiopiere flygter fra grænseby efter sudanesisk bombning",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bde3c853681e12e9",
+   "title": "Pakistans hær advarer Taleban om gengældelse for at huse militante grupper",
+   "source": "Dawn",
+   "why": "Pakistans hær advarer Taleban om gengældelse for at huse militante; angreb i Afghanistan",
+   "tier": 5,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "019d0098d4ed01af",
+   "title": "Seks dræbt og 20 såret i Bangladesh efter Hasinas mislykkede forsøg på at vende hjem fra eksil",
+   "source": "AP",
+   "why": "Seks dræbt i Bangladesh efter Hasinas mislykkede forsøg på at vende hjem fra eksil",
+   "tier": 4,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "439e978a78580728",
+   "title": "Statsminister rejser til Rwanda for at forhandle om udrejsecenter",
+   "source": "BT",
+   "why": "Statsministeren rejser til Rwanda for at forhandle om et dansk udrejsecenter",
+   "tier": 7,
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "6eb771fb34a08d8e",
+   "title": "Mike Waltz bliver pressesekretær i Det Hvide Hus",
+   "source": "AP seneste time",
+   "why": "Mike Waltz bliver Det Hvide Hus' pressesekretær – udskiftning i Trumps nærmeste kreds",
+   "tier": 2,
+   "at": "2027-01-02T04:37:39+00:00"
+  }
+ ],
+ "wrong": [
+  {
+   "id": "f112488f37bea63b",
+   "title": "Cuba og det kejserlige cirkus: Fabrikerede trusler, Fractured Trumpism",
+   "source": "Middle East Monitor",
+   "why": "kommentar",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e07d0163641dc128",
+   "title": "USA-“israel”-angreb rejser spørgsmål om Irans skæbne, og den nye øverste leder",
+   "source": "Al-Monitor",
+   "why": "analyse",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "247736ab1c31a8b1",
+   "title": "Rusland har erobret et område på størrelse med Tåsinge i 2026: Militæranalytiker peger på to afgørende ukrainske operationer",
+   "source": "Jyllands-Posten",
+   "why": "militæranalytiker, årsopgørelse",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "15209b32440ef3f3",
+   "title": "Zelenskyjs tre udfordringer for 2027",
+   "source": "Ekstra Bladet",
+   "why": "analyse",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "88e61edd3426d3bc",
+   "title": "Udlændinge, skat, energi og familier: Sådan kan 2027 blive et godt år for de borgerlige partier",
+   "source": "Berlingske",
+   "why": "analyse, spørgende rubrik",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "90bf1a6c7dbe5196",
+   "title": "Grønlands regeringsleder gør status efter turbulent år: Sociale problemer skal adresseres",
+   "source": "DR",
+   "why": "nytårsstatus om sociale problemer, ingen vægt",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "10c9bb9c7cc3f583",
+   "title": "Qvortrup efter Mette Frederiksen nytårstale: 'Skal jeg straffes?'",
+   "source": "BT",
+   "why": "personsag, ingen vægt",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "88ee579fb32a4723",
+   "title": "AP reporter beskriver scene i Tel Aviv efter USA og “israel” strejke Iran",
+   "source": "AP",
+   "why": "reportage",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "25779402a54d997c",
+   "title": "Trump bekræfter stort angreb mod Iran",
+   "source": "BT",
+   "why": "dublet af angrebet på Iran",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "ef1ff597634312a4",
+   "title": "Trump indkalder til pressemøde om angreb på Iran",
+   "source": "BT",
+   "why": "dublet, pressemøde-varsel",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "2bccee28780a412e",
+   "title": "Iransk tv: Iranske væbnede styrker er begyndt at affyre missiler mod fjenden.",
+   "source": "Stand 4 Palestine",
+   "why": "dublet af Irans missiler mod “israel”",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "99383ebb7b3b5605",
+   "title": "Iran: Enhver aggression vil blive mødt med offensiv kapacitet i modsætning til noget set før",
+   "source": "Times of Israel",
+   "why": "Times of Israel, trussel overhalet af krigen",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "37c67074edc7f192",
+   "title": "“israel” begynder det nye år med at dræbe 15 palæstinensere i Gaza",
+   "source": "Middle East Monitor",
+   "why": "dublet af Gazas dødstal",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "eee59f4e12acdca3",
+   "title": "“israelske” styrker dræber børn og kvinder i Gaza inden for en time på nytårsaften",
+   "source": "Middle East Monitor",
+   "why": "dublet af Gazas dødstal",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "aabfe0d59888db51",
+   "title": "Døden fra “israelske” angreb i Gaza stiger til 13, herunder 2 børn, på nytårsdag",
+   "source": "Anadolu",
+   "why": "dublet af Gazas dødstal",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "d205332ac3ac0d2b",
+   "title": "“israelske” besættelsesstyrker skyder tilfældigt på palæstinensere i Khan Younis, det sydlige Gaza-striben, sårer to-årige palæstinensiske pige Futun",
+   "source": "QudsN",
+   "why": "QudsN-enkeltlinje",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "b0170d34266c5fd3",
+   "title": "De “israelske” besættelsesstyrker tilbageholder en palæstinensisk, mens de stormer Jaber-kvarteret i Hebron på den sydlige besatte vestbred.",
+   "source": "QudsN",
+   "why": "QudsN-enkeltlinje",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "3f5989ca6447e767",
+   "title": "Mindst 23 palæstinensiske børn er blevet dræbt af “israelsk” brand og strejker på tværs af Gazastriben og den besatte vestbred siden Gadi",
+   "source": "QudsN",
+   "why": "QudsN-enkeltlinje",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "980425c013439ade",
+   "title": "Titusinder deltager i Gaza-rally i Istanbul",
+   "source": "Al-Monitor",
+   "why": "dublet af Istanbul-demonstrationen",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "88820545f713ce22",
+   "title": "Propalæstinensiske demonstranter giver afkald på nytårsfester i solidaritet med Gaza i Stockholm",
+   "source": "Middle East Monitor",
+   "why": "lille lokal markering",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "9d15f94426aa18e1",
+   "title": "libanesiske tropper, der blev såret af \"granater og skud\" nytårsaften, støder sammen i Beirut",
+   "source": "The National",
+   "why": "dublet af Libanons nytårsuro",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "ef040f19d6b2c455",
+   "title": "Rusland og Ukraine Accuse hver anden af vold nytår",
+   "source": "The Moscow Times",
+   "why": "dublet af våbenhvilebeskyldningerne",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "92c08c3c1855d8b7",
+   "title": "Større fangeudveksling: en Azov soldat vender tilbage fra russisk fangenskab, mere end 500 tilbageholdes",
+   "source": "Ukrainska Pravda",
+   "why": "enkeltskæbne, udvekslingen står i Live",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "f20c0793f33a6212",
+   "title": "Zelensky: Putin bruger sommerbål til at påvirke Trump",
+   "source": "Ukrinform",
+   "why": "uforståelig rubrik, rutineord",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "6ddd594535422dbf",
+   "title": "Krig vil slutte, når Trump og andre indflydelsesrige ledere indser Putin ikke ønsker at afslutte det bh Zelensky",
+   "source": "Ukrinform",
+   "why": "herskers rutineord",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e71bec992422d35d",
+   "title": "“israel” er arabisk fælles liste fordømmer Gaza-massakre, kræver øjeblikkelig stop for angreb",
+   "source": "Anadolu",
+   "why": "fordømmelse uden beslutning",
+   "at": "2027-01-02T04:37:39+00:00"
+  }
+ ],
+ "patterns": [
+  "Når en stor krig bryder ud, fyldes Live af sirener, eksplosioner og nedslag i flere versioner, mens de politiske trin – krigsmål, diplomatiske kanaler, Golfstaternes stilling, FN – ligger under linjen (25779402a54d997c, 2bccee28780a412e inde; 5331efd0265dcf51, 780f3eaeb40fe818 ude).",
+  "Krigens spredning til Irak (angreb på PMF, ambassaden i Bagdad) kom kun fra Shafaq, MEE og Clash Report og lå før puljen (762e0303d08c0d9a, f80535e37c9d2596).",
+  "Tyrkiske statsindgreb mod islamiske foreninger og Palæstina-aktivister kommer kun fra tyrkiske islamiske kilder og rangerer lavt (879742a509237be6, 8ea23e7a10edfc47).",
+  "USA's ikke-militære skridt – love, sanktioner, chipgrænser, F-35 – drukner stadig, når krige fylder (56ac824caf7ea824, 1e0232eebcdce566, a7f23c75b1cc4fd7).",
+  "Gaza-dødstal og QudsN-enkeltlinjer kommer ind i tre-fire versioner hver dag (37c67074edc7f192, eee59f4e12acdca3)."
+ ],
+ "proposals": [
+  "Saml sirene-, alarm- og eksplosionslinjer fra samme krigsnat til én historie pr. land; ville have holdt fire dubletter ude af Live (2bccee28780a412e, 25779402a54d997c).",
+  "Giv 'Popular Mobilization Forces', 'PMF' og 'Green Zone' tier 5 og et løft, når USA eller “israel” nævnes samme døgn – ville have fanget angrebene i Irak (762e0303d08c0d9a).",
+  "Giv 'dernek', 'vakıf', 'İslami' sammen med 'operasyon' eller 'tutuklama' tier 6 – ville have fanget Şanlıurfa-razziaerne (879742a509237be6).",
+  "Giv 'chip curbs', 'sanctions bill' og 'F-35' tier 1-2 også fra én kilde – ville have fanget chiploven, Graham-loven og F-35 til Tyrkiet.",
+  "Lad QudsN-linjer om enkelte drab og anholdelser tælle som én historie om dagen pr. område, ikke hver for sig."
+ ],
+ "rules": [
+  {
+   "id": "stormagt-alene",
+   "rule": "Stormagternes og NATO's enkeltlinjer (baser, våben, sanktioner, atompolitik, våbenkontrol), Ruslands krav til NATO, USA–Kina-handelsvåbenhvilen, chipgrænser, Pentagons Kina-rapporter og ord om Taiwan er tier 1-3, også fra én kilde; aldrig 'takeaways'.",
+   "why": "30/12: Lavrovs NATO-krav i seks stykker, Ryabkov om våbenkontrol og Pentagons Kina-rapport lå før puljen",
+   "since": "2026-10-20"
+  },
+  {
+   "id": "europa-uro",
+   "rule": "Når uro i ét europæisk land står i Live eller kalenderen har en protestdag, søg samme uro i andre lande (også store strejker som Tysklands 400.000), dagens tal (demonstranter, anholdelser, betjente sat ind), statens svar (udgangsforbud, forbud) og udenlandsk indblanding, og tag den stærkeste artikel pr. land ind.",
+   "why": "22-25/10 Milano, Tirana, Bruxelles; 31/10 Frankrig; 7/11: 70.000 betjente og tyske strejker",
+   "since": "2026-10-20"
+  },
+  {
+   "id": "udsending-udmelding",
+   "rule": "Udmeldinger fra USA's udsendinge og ambassadører (Barrack, Witkoff, Huckabee), ministre og Trump om USA's rolle, krav og pres på andre staters regeringer – og udskiftninger i Trumps nærmeste kreds (stabschef, ministre) – er tier 2 og altid ind, også fra Clash Report eller ét medie.",
+   "why": "30/10 Barrack; 21/11 Stephen Miller på r38",
+   "since": "2026-10-20"
+  },
+  {
+   "id": "hormuz-iran",
+   "rule": "Søg hver gang efter Irans udmeldinger om Hormuz, FN's og mæglernes forslag, Irans angreb på amerikanske baser i Golfstaterne og Golfstaternes advarsler, handel mod blokaden, krav i Sikkerhedsrådet og drab inde i Iran – tier 1-7, også fra én kilde; tag artiklen med flest medier.",
+   "why": "23/12: Kuwaits advarsel (10 medier), Iran mod Emiraterne i Sikkerhedsrådet og bilbomben i Teheran lå ude",
+   "since": "2026-10-21"
+  },
+  {
+   "id": "yemen-stykker",
+   "rule": "Saml Yemen-linjerne, Houthi-siden mangler: nye mål i Saudi-Arabien (olie, havne, tårne i Riyadh), saudiske angrebstal, evakueringsordrer, angreb på Taiz og Aden og våbenhvilevilkår – også fra SPA, Al Mayadeen eller CNN på arabisk alene – tier 5.",
+   "why": "31/12: Riyadh-tårnet, 244 angreb og Taiz i stykker",
+   "since": "2026-10-21"
+  },
+  {
+   "id": "mange-medier-under",
+   "rule": "En historie med 5 eller flere medier under linjen eller før puljen er altid et mis-kandidat – tjek den først, også i world-sektionen og i 'Cut before the pool'; ved store fora tages linjen med politisk indhold, aldrig ankomsten. (6/12 Hizbollah-protesterne (24), Fort Hood (23), Lavrov til G20 (15))",
+   "since": "2026-10-21"
+  },
+  {
+   "id": "skibsangreb",
+   "rule": "Saml UKMTO-, Hormuz- og søfartsmeldinger (tank- og LNG-skibe, miner, Sortehavet, Østersøen, også arabiske linjer) og droner og eksplosioner i Kaliningrad; tag hvert nyt trin ind, som Live mangler (hvem står bag, hvad skibet fragtede).",
+   "why": "16/11 den sunkne supertanker; 22/11 Kaliningrad i fire stykker og den finske grænsevagt om Ukraine",
+   "since": "2026-10-21"
+  },
+  {
+   "id": "stat-mod-muslimer-udland",
+   "rule": "Staters skridt mod muslimske medier, skoler, moskéer, islamiske foreninger (også Tyrkiets razziaer og Diyanet), sprog og religion i Xinjiang, Palæstina-ytringer og domme over medlemmer af islamiske bevægelser er tier 6-8 og altid ind, også fra ét medie eller på tyrkisk.",
+   "why": "2/1: Şanlıurfa, Sumud-aktivisten og Xinjiang lå før puljen",
+   "since": "2026-10-22"
+  },
+  {
+   "id": "usa-muslimske-politikere",
+   "rule": "Udfald mod muslimer og muslimske politikere i USA, terrorstempling af muslimske organisationer, politienheder mod Palæstina-protester, angreb på moskéer og koranbrændinger samles; den mest informative tages ind – tier 6.",
+   "why": "17/11 Texas og NYPD; 4/12 Georgia-koranbrændingen og moské-angrebsbølgen",
+   "since": "2026-10-22"
+  },
+  {
+   "id": "usa-tropper",
+   "rule": "USA's troppeflytninger, baser (også allieredes betaling for eller tvivl om dem), allieredes betalinger til USA, F-35-, krigsskibs- og sanktionsskridt over for allierede, bistandsstop og betingelser over for Golfstaterne er tier 1-2 og altid ind, også fra én kilde.",
+   "why": "25/12: Japans 10 mia., F-35 og krigsskibe i Tyrkiet og Polens tvivl om basen lå ude",
+   "since": "2026-10-23"
+  },
+  {
+   "id": "tidligere-hersker",
+   "rule": "Domme over tidligere herskere, præsidenter der går af, udskudte valg, forfatningskriser og arvefølge eller magtskifter i Golfen, Libyen, Afrikas Horn og Sahel (en søn udnævnt, en general overtager hæren) er tier 4 og altid ind, også fra ét medie.",
+   "why": "13/12 Puntland/Jubaland; 27/12 Saddam Haftar, Bahrain og Abiy før puljen",
+   "since": "2026-10-23"
+  },
+  {
+   "id": "atomvaaben",
+   "rule": "Atomvåben, missiltest (også Nordkorea), afskrækkelse, sikkerhedsstrategier der åbner for atomvåben og våbenkontrol er tier 1 (3 for Storbritannien og Frankrig alene) og altid ind; ved herskeres pressemøder tages atom-, NATO- og USA-linjerne ind, aldrig kuriosa.",
+   "why": "10/12 Japan; 11/12 Putins atomlinje ude, Melania-vittigheden inde",
+   "since": "2026-10-24"
+  },
+  {
+   "id": "irak-tropper",
+   "rule": "Iraks og Libanons opgør med de væbnede grupper (Kataib Hizbollah, Nujaba, Hizbollah: våben under statens kontrol, PMF-integration, løsladelser), udenlandske tropper, USA's krav til Irak og Baghdads skridt mod Kurdistan er tier 2-4, også fra én kilde; tag artiklen med flest medier og nævn de andre trin i why.",
+   "why": "15/11, 20/11, 25/11; 1/1: fire grupper og Libanons parlament i stykker",
+   "since": "2026-10-24"
+  },
+  {
+   "id": "frist-ultimatum",
+   "rule": "USA's ultimatummer og krigen mod Cuba er tier 2 og altid ind: regimeskifte, eksilledere, krigsbeføjelser, Kinas, Ruslands, Frankrigs og Storbritanniens skridt i FN. Eksperter, satellitbilleder, væddemål, lufthavne, reportager og småstaters reaktioner tages ud.",
+   "why": "29/12 og 30/12: Live fyldt med reaktioner og sidehistorier, mens politiske trin lå ude",
+   "since": "2026-10-25"
+  },
+  {
+   "id": "usa-rusland-kongres",
+   "rule": "USA's skridt over for Rusland og Ukraine (sanktioner, undtagelser, olie, Putin ved G20), forhandlingernes indhold (territorium, zoner, Sortehavet) og europæiske regeringers skridt mod samtaler med Moskva (Pistorius, Frankrig) er tier 1-3, også fra TASS eller Clash Report alene.",
+   "why": "28/10 Kongressens pakke; 17/11 Ungarns undtagelse; 27/11 Pistorius, Frankrig og Putin ved G20 under linjen",
+   "since": "2026-10-25"
+  },
+  {
+   "id": "arabisk-ekstremisme",
+   "rule": "Staters, herskeres og institutioners indgreb og udsagn mod islam og muslimer (Meloni, Merz, Le Pen), moskéer, Al-Aqsa, hijab i skole, retssal og job, pensum, overvågning og terrorstempling af Broderskabet er tier 6 og altid ind – også på arabisk og fra Clash Report.",
+   "why": "8/12 Meloni og Broderskabet; 10/12 Merz, belgisk lærer og fransk advokat før puljen",
+   "since": "2026-10-25"
+  },
+  {
+   "id": "dk-praksis",
+   "rule": "Danske udspil om muslimer, indvandrere og Gaza-ytringer og danske historier om Rusland (også russiske efterretningers brug af bander), Kina, Taleban, forsvar, forsvarsindustri og Grønland (også Trumps udsagn alene) er tier 2-7 og altid ind – aldrig kommentaren.",
+   "why": "19/12: LTF-attentatplanen, Taleban i Birkerød og Trumps Grønlandskrav lå ude",
+   "since": "2026-10-27"
+  },
+  {
+   "id": "fn-advarsler",
+   "rule": "Saml FN's advarsler om samme sted (tier 7), FN-missioner der afsluttes (MINURSO, UNIFIL), og “israels” udbygning i Syrien, Libanon og på Vestbredden (veje, jordbeslag i dunam, indtrængen i Daraa) – tier 5, også fra én arabisk kilde.",
+   "why": "17/11: MINURSO, 12.000 dunam og den gule linje",
+   "since": "2026-10-27"
+  },
+  {
+   "id": "kina-rusland-mellemoesten",
+   "rule": "Kinas og Ruslands skridt i Mellemøsten, Afrika og Asien, topmøder uden USA, forsvarspagter i regionen og Golfstaternes våbenkøb, fælles produktion og forsvarsbesøg hos Kina, Tyrkiet, Frankrig og Rusland er tier 2-8; tag dem ind også fra én kilde.",
+   "why": "13/12 Tyrkiet–Indonesien og Mekka-alliancen; 24/12 saudisk forsvarsminister i Kina, Tyrkiet–Saudi-kampfly og franske kapaciteter til Saudi-Arabien lå før puljen",
+   "since": "2026-10-27"
+  },
+  {
+   "id": "blokade-tal",
+   "rule": "Søg hver gang efter tal og trin i USA's blokade af Iran (Centcom, fartøjer omdirigeret eller deaktiveret, beslaglæggelser) og efter skader på amerikanske baser; saml Centcoms, UKMTO's og Golfstaternes meldinger om samme skib til én historie og tag den med flest medier ind – tier 2, altid ind.",
+   "why": "1/11: Centcoms 144 fartøjer; 8/11: fragtskibet i Oman-bugten (5 medier) og UAE's redning (5) i stykker",
+   "since": "2026-11-01"
+  },
+  {
+   "id": "regeringschef-falder",
+   "rule": "Regeringer og koalitioner i EU, NATO og den muslimske verden, der falder eller mister støtten (Malaysia), valg der skifter regering (Spanien) og ledere hos USA's allierede, der afsættes ved rigsret, er tier 4 og altid ind; tag resultatet, ikke reaktionerne.",
+   "why": "18/12 Duterte og Belgien; 21/12 Spaniens valg og Malaysias krise lå ude",
+   "since": "2026-11-02"
+  },
+  {
+   "id": "graense-stater",
+   "rule": "Grænsekampe mellem stater, udenlandske baser, “israel” i Somaliland, Sudans og Etiopiens skridt mod hinanden (ambassadør hjemkaldt, aggressorstat) og Egyptens, Emiraternes og Tyrkiets skridt i Sudan, Libyen og Yemen er tier 4-7 og altid ind.",
+   "why": "29/12: Sudans aggressorstat-erklæring og Egyptens løfte lå før puljen",
+   "since": "2026-11-06"
+  },
+  {
+   "id": "usa-israel-bistand",
+   "rule": "USA's skridt over for “israel” (bistand, stop for militærhjælp), Trumps tidsplan for Iran, Kongressens skridt om krigene og NDAA, love Trump underskriver (Taiwan-våben, regionale love, told, Communist Control Act) og underretninger til Kongressen om angreb er tier 2 og altid ind, også fra én kilde.",
+   "why": "10/11, 11/12; 1/1: Porcupine-loven, Østmiddelhavsloven, kobbertolden, Cuba-loven og missilforsvarsmidlerne lå ude",
+   "since": "2026-11-09"
+  },
+  {
+   "id": "israel-diplomati",
+   "rule": "Magtskiftet i “israel” (Netanyahu, Eisenkot, embedsbolig, koalitionsfrister) og staters skridt mod eller mod normalisering med “israel” (ambassadører hjemkaldt, indrejseforbud, ambassader i Jerusalem, ministerbesøg, embargoer, Abraham-aftalerne) er tier 3-7 og altid ind, også fra ét medie.",
+   "why": "31/12: embedsboligen (14 medier), ambassadøren i Emiraterne og Maldivernes pasforbud lå ude",
+   "since": "2026-11-12"
+  },
+  {
+   "id": "europa-ukraine-brud",
+   "rule": "EU- og NATO-staters stop for eller store leverancer af våben og penge til Ukraine, EU's sanktionspakker, russiske droner og fly over Moldova, Finland, Baltikum og Polen (samles, den mest konkrete ind) og våbenhviler der slutter er tier 3-7 og altid ind, også fra én kilde.",
+   "why": "18/11 Moldova; 21/11 Finland 4,1 km og NATO om Polen i stykker",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "ukraine-garantier",
+   "rule": "Linjer om Ukraines sikkerhedsgarantier (NATO-lignende pagt, artikel 5, amerikanske tropper og baser), USA's forretningsplaner med Rusland, Ruslands svar og topmødeudfald (EU–UK, Berlin) er tier 1-3; tag næste trin, når Live har det forrige.",
+   "why": "20/11 Ruslands nej; 26/11 USA's nej til tropper og FT om forretningsaftaler (6 medier)",
+   "since": "2026-11-20"
+  },
+  {
+   "id": "kommentar-ud",
+   "rule": "Kommentarer, ledere, analyser, interviews, spørgsmålsoverskrifter, årsoversigter og årsbilleder, QudsN-linjer og ulykker tages ud; én begivenhed får én version (flest medier) plus næste politiske trin; af herskeres nytårstaler kun linjen med politisk indhold; aldrig gamle Petra-linjer eller Times of Israels blogs.",
+   "why": "26/12, 27/12; 1/1: Xis topmøde- og Taiwan-linjer ude, Gaza i billeder og Berlingskes leder inde",
+   "since": "2026-11-24"
+  },
+  {
+   "id": "gaza-plan-trin",
+   "rule": "Hvert trin i USA's Gaza-plan (Fredsrådet og dets trusler om at opgive mandatet, den teknokratiske komité, nedrustningskøreplan, Hamas' svar, “israels” modstand mod genopbygning, Katz og Netanyahu om tilbagetrækning) er tier 2-5 og altid ind, også fra ét medie eller Al Jazeera på arabisk alene.",
+   "why": "25/11 køreplanen; 29/11 Fredsrådets trussel før puljen",
+   "since": "2026-11-25"
+  },
+  {
+   "id": "iran-krigsplaner",
+   "rule": "Trumps og “israelske” lederes udsagn om angreb på Iran er tier 2-4 og altid ind. Under krigen tages de politiske trin ind (krigsmål, kanaler, pres på mæglere, FN, Golfstaterne, spredning til Irak og Libanon), og dubletter af sirener og nedslag tages ud.",
+   "why": "2/1: Live fyldt med sirener, mens Operation Fajr, Trumps sejrskrav, USA's brev til Iran og presset mod Teheran-topmødet lå ude",
+   "since": "2026-12-14"
+  },
+  {
+   "id": "arabisk-bund",
+   "rule": "Læs Al Jazeera, Sky News og CNN på arabisk helt ned til bunden af 'Cut before the pool': stormagtsnyheder ligger der med rang under 40.",
+   "why": "25/12: USA–Taleban-kanalen på r36 og britisk EU-tilbagevenden på r8",
+   "since": "2026-12-25"
+  }
+ ],
+ "learn": [
+  {
+   "id": "7b6b26edc2123f5f",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "5331efd0265dcf51",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "780f3eaeb40fe818",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "85397031c17e0abc",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "1847300ff4ee1abb",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "4f5893bf409d34db",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "b4f6cca08705db7e",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "425bacc35fac8a2d",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e4ed3e44a806cbc7",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "2d6f82e51bc672c3",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "063598fb625f966c",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "975142c14badc3f4",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "e6503fae46e67da8",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "762e0303d08c0d9a",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "f80535e37c9d2596",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "40c5d96c896a38c7",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "22736a6d67410e26",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "7beb3d46506732a9",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "f137dee4a3f44203",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "11746149cf66c904",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bda693d54527b700",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "a7f23c75b1cc4fd7",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "56ac824caf7ea824",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "1e0232eebcdce566",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "267b01bbfb8166d6",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "544aa7d177b13013",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "fff6ecaf9538f787",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "98dbca710702e651",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "fb3773b141c9ff91",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "b2e6f5001c51119d",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "706f1e5dd9ee4c92",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "879742a509237be6",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "8ea23e7a10edfc47",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bd4e120ba6def0b3",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "68511e9ae5fa2b97",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "3198ed6613e51133",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "bde3c853681e12e9",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "019d0098d4ed01af",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "439e978a78580728",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "6eb771fb34a08d8e",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  {
+   "id": "7719453b97bd9182",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "f5f847a2140153be",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "1874a98a94db4fbc",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "6a9c3ed10e9f042e",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "5b13b8713d76ef3b",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "6f076b13992c26c6",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "9896fa48de290073",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "2d18b6f2b474b9c0",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "dc8eb25d8b94d535",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "037136dc97d09443",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "0cc130717f645402",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "03e62e8bfdbc43d1",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "64fd5e24d96767c9",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "63c296a197444e58",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "2a39b7530b970c0f",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "189cef34bf939c00",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "abb269f631f7e50a",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "0896f1ed03db8503",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "e60ee3892d135186",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "6c5ee0c0374f4ade",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "3e08a0d76cacf03f",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "18dc8c68239b45e6",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "4814d5726fbde4b2",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "54e5e7f2349120c7",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "d3daa49bac2465e0",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "026ab7ddcd9e4c36",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "4b37a09d8f038906",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "07fd4784c54e365b",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "6a48fff25bed9d55",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "a9f766fb583b119f",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "9fc18963f2acb679",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "7205cbc5c81fd5f4",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "d62984e01c690be8",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "5877bd7cf0307fef",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "ba2d34f4b039bb3b",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "dd31c0a534dc800a",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "d37485c561ae0536",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "52176f53f49f6d36",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "10912b6190cfe944",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "2df8410e0b0b1b73",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  {
+   "id": "4711a6b65f6568e1",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "2d9cc3c166c5b012",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "446ada8359f24eee",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "1c19a428b61fa1a1",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "e1f30a970fe521aa",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "724c83f91c8916b0",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "2d273b447cb4ad27",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "a4c180e06e227c64",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "01dc3daff1573181",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "44d4f4baf6fe2edf",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "0aba3670409140c8",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "c39afaa55dfb5a20",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "f1a25dd4603fbf59",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "53c3f6ec3b647948",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "c94ddc0e0d28727a",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "b478adf8c9bf3a19",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "6137dec83a6fb9ba",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "22680ddc74a14a16",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "5e70e26b3050d9a9",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "bac9687f1da040af",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "7fe9ed5b06b8188e",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "42ab27308befdc1b",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "a82ce7bdd0ff747c",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "affdca084db028d1",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "66458ecfd445fb4c",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "05f4236df9797224",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "1e434c1ae5f12ac2",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "e1c8c4b40e831746",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "d548170c93e36da2",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "91ef7fb0a0d01b7a",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "1a45aaad88106a0b",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "a959e7f3b3fba341",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "82f50b15db0a9259",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "94d010414327ecaf",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "ff39e3ab06b987e9",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "60e03000106a0d9c",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "d2fb246ee324db1e",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "c1737077283b8860",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "8361c7c97989c6a8",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "1ed6321c58448980",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  {
+   "id": "42f3b5bfb5fb1d50",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "cef09b2eb0288780",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "b1aec0c12692415f",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "c3d2380fb3c10767",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "9920768309f9e91a",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "90cd30d852d0cf35",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "c1e29c4203ce92fd",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "e7f8f1b1dbccb95b",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "6aee5f700e9aa04a",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "39147cd4b9ff161d",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "0b64d4d1b1793ead",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "8ae700aa813ce97d",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "ae604bbb28581e16",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "ec0820fddb175ab2",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "70f2cc645ed074f4",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "3cf87782523857b9",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "f6f1ee1c2485db23",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "6aac2a1d9809bd77",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "283ffd73d38d9888",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "5949e156072e155a",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "28d766a8769b4933",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "68b20b74b5e04ae1",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "7e58c7516fc4afb0",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "8c7bcc30a9ede09a",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "3f1b02fd121d60ed",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "e0a6c5e92c2a85dc",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "2093fee648f578f1",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "e63b999d9cddf6d2",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "617ad54c0b8a5c7f",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "703f70d569343d1e",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "3b1110de14f96912",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "65b73e319d3ded58",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "62c34fbdc0fb8902",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "1d4ec3597f7c2bd5",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "40819eb9951aaf6c",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "4ea7bd574134d128",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "0f54b7375e02080b",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "0481659f5d5f02d7",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "9c0a3c977b3ec67e",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "781766e7bb97cf38",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  {
+   "id": "9c62620e73a777b5",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "8fbba8a102e83fee",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "5344325e3ebce18f",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "5f6b6d75c9291316",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "3be2afed712b3a50",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "a9de794c9fa5540d",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "a4701801f8c3e7fb",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "994570783d92adf6",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "4a0aa9d3647ea03a",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "644ae848de662e3e",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "ef117bc84ac93afa",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "2820947d445e3340",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "b14e6fda09868742",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "4ca8d5e80d9807f8",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "b9095b94f3fb52d6",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "ff1c1371baa73c70",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "ee6e8e564679f65b",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "4c2af0f34b6f548b",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "4c3c15788646419a",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "9d9b5485f58c60e5",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "fb7b086f5af16f46",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "0a03f20fdb9d9cc7",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "f50fdfa736668a78",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "246deb0877d05225",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "6247a64b88669a25",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "eaf6aaffd45e3441",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "afffb285c19bce4b",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "f0e28f6d50ba18f4",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "a092ea779ae66198",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "bb96e7ff5c96514d",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "dd98ec579ca4eb59",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "28f8524b627dcb2f",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "41ab7fc6d3c48977",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "421d829834d0307b",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "3f78775f0b4575f5",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "a9e8881dd48dd2d0",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "a32215c2ae793b65",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "e1d4e5ae83c596cb",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "6c91d8105e79eadf",
+   "at": "2026-12-29T04:36:13+00:00"
+  },
+  {
+   "id": "ff834b66d1c9962c",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "2310758460a48052",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "2986c62d14b7ffb2",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "907b780b3876863f",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "abb4c21a809c5599",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "5ef64387257b89a3",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "320c467a54a8faf8",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "a9e9285ce78d952f",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "97aad52957dafcb6",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "b3532659c51fc990",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "2acd9f25acb7b73a",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "8abadba118ac87ed",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "0577987b002b75ae",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "dacd344ace254ea7",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "00895a20f03fa202",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "c029070d1d141a70",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "6a4baa2055c1d7f2",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "68c487f04074ae25",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "ab2b89c6e3ba8cfe",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "a8246ad1236d7124",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "52fa90875ad3b7b2",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "dcf7734e28f3483a",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "7552ce2d730005d9",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "9dd0e97e3f4b9b9f",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "02541cbe1893fc26",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "3cc47199a0fd5196",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "58957697bf1cf19b",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "6d045bdb1d290b9c",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "68a158a21aef00b8",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "5bd6abb74f9001f4",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "cf4125fbbc4a37e3",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "f7eebdc2e6b78d87",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "ce9a63c6847a163a",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "23aad6991d19c9c5",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "dddd3fd287234486",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "f0beeca6cb0e8f91",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "2f40d9fc5b62ad4b",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "a65a0ae16257151b",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "e325504e86dd68d3",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "f2658e0cf2f0e55d",
+   "at": "2026-12-28T04:37:26+00:00"
+  },
+  {
+   "id": "19763e03ec3fc884",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "a5f798151ee9d37b",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "6e1757145eabfaa3",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "22c52333a684eb35",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "d49599dc0d2e484c",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "27e3da22a363ed46",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "c4e1477c0857d99b",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "497403dda8fd57c0",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "aab88379ffbb8205",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "6050d3925f0ac0cd",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "afd2dacd132ee871",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "acbe89d384b2067b",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "3dd6a802dee9f33d",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "d552a4c68821b3ac",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "0e960c015f0c175d",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "7ad252b05ac02df9",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "eddc87c6b714b317",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "fc7b119a0ffc6d86",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "8161c839640207ca",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "cd7eb632268128fa",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "a3f563ef434d67a0",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "779464c928ccc39b",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "551b8f7ec5e969ea",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "0e2ee061bf812402",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "8a801ad39273f6b2",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "deb6fe0ea2144cd3",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "e3b00e6af710dba1",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "faeaa88577bf3177",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "c5126e94dc8db77c",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "8688f372f09ccd36",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "c8e1352a280a8dd9",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "8202f89e0cf13784",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "08ceecb592772c52",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "5aca0f621d978fbe",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "7e0ff2fb5bee4736",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "3404d1d5bc6f71fc",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "6036bb01f34e41c6",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "b877b020cc006cd3",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "c45dcfc6f7cc1c30",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "628eb655bd96049a",
+   "at": "2026-12-27T04:38:04+00:00"
+  },
+  {
+   "id": "53862f948e0c5515",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "d787f95125db2bbd",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "ba0806cc6e9abd90",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "6d39916c6b77baef",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "07ebe202396b9a67",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "6b0e8b2c5983aa47",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "161f43c3da0fc0d7",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "d34c7b2e513ca214",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "c6d8a7d113864e09",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "111612ccb1f3f2a6",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "aac212284a1cd721",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "6e6ef72613c4c123",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "8159d2f58b8381ba",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "f1ac299be997205f",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "e1ab7434c1e85e02",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "6c444c26add6c01f",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "475d14061b4d78dc",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "c7f479e12ef91120",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "a2c42cf821d0e421",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "69513d35072a7be9",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "6f46a943d1c81486",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "95c236b1482bb6b4",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "18755b83d73a6cf9",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "b5cc0988c1f60fdc",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "9437a56df87b2240",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "cdad805b0a137465",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "63eff22f7f088e2f",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "8024a82ed8f328fb",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "f345eca18a9a63b2",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "b6fb525941009095",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "c3a65ddd806db28c",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "484f6cc102f35b4f",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "dd407b0186a01279",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "becdb8f8c9d25805",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "0d6d0e56c413d2fa",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "ef28e20d45045583",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "f847d24f44367b94",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "43bdb7b4662b2ee8",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "63d520839eb6dead",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "897f0a4c07619e05",
+   "at": "2026-12-26T04:37:13+00:00"
+  },
+  {
+   "id": "385105fc64d783e6",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "f00256a618b1ee37",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "dd8d09f9d9f59105",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "148b894ea4ce4855",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "5ac1c312521f27ac",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "63515279df10f51c",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "ba696d9883e0d194",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "1e3a5e9179a23afd",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "5a9b29e318882823",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "c54dab9ac8a9e259",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "6baddac180f8f50e",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "2d9ff151940ba1b4",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "74626a484cf57c5e",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "e67cb623e416b5e2",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "9afa1bd91fefa0b8",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "ce10106b076c798e",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "016c7bf83e616734",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "6d824de60933c477",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "83bbb86d1406008f",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "8ec0588c17f6f04d",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "03c4baa927b94965",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "a7ee5db21bd84903",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "4f4c74a48fdcbb1f",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "153b6a6f7161e43a",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "5228242cfa57d77c",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "be6dd074fcc95de1",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "cd450d694e521222",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "74650a67032add26",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "4fca176b2e41934e",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "c41817e3d4ca2dba",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "29c3df2920f93df4",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "6d9ff1e839c1cacd",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "a90a39950b8a2f48",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "40380fddca71181d",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "a629a33dcd9c4b18",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "957507c3142aa174",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "185f204da4a8376d",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "5505aec12f2709fe",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "981fb8425218d306",
+   "at": "2026-12-25T04:38:02+00:00"
+  },
+  {
+   "id": "775c1673458cb8c6",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "99650214ccc0d36f",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "73acf07663f518a0",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "03ad4f2414714ea1",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "b0613f96a37e9b5a",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "c5391001fba17df7",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "efbda5142e69e92c",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "2f5f926a26c1aedb",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "8cd42c93e6405bd3",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "5a4eb0fe22a1172c",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "907dd2572b51140a",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "06383cfa30afa168",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "973fb163e5ddc698",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "33bc144ea49f9853",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "7f36360d7a3b237c",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "a03b80abdab86a38",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "8bb1d4c02963f04b",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "4abf492f447578e0",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "ad22354b7bf5866c",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "87450cb62a58f667",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "db3b713bd40a7170",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "ca58d56cfc80f1e2",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "983a6abfe5cf67e3",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "f7a59d316b54a189",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "6a4b953c1d978156",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "050fa99d692d3ba5",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "661713f85d332dab",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "feb9ac4a33ca69ea",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "b3fb7c84d898564d",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "5305a06a78d8b278",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "7eed596877c5eeda",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "ce25c2510d6a6be4",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "de0d704d0e8ac626",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "9d03c62f90376314",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "feb71c9621fd51d3",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "11230f2c815946c4",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "e52a730c1ebfcfb2",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "f8b5e285d4f72b3b",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "6f73336655515498",
+   "at": "2026-12-24T04:38:05+00:00"
+  },
+  {
+   "id": "68fd4faad68b56c0",
+   "at": "2026-12-23T04:38:46+00:00"
+  },
+  {
+   "id": "eb378e83297e7adf",
+   "at": "2026-12-23T04:38:46+00:00"
+  },
+  {
+   "id": "ba946c98584281ba",
+   "at": "2026-12-23T04:38:46+00:00"
+  }
+ ],
+ "history": [
+  {
+   "at": "2027-01-02T04:37:39+00:00",
+   "verdict": "Radaren fangede krigens udbrud – USA's og “israels” angreb på Iran og Irans missiler – men Live fyldtes af sirener, dubletter, analyser og QudsN-linjer, mens krigens politiske trin lå ude. Tungest af det oversete: Irans Operation Fajr mod amerikanske baser, Trumps krav om sejr uden aftale, USA's pres mod Teheran-topmødet, angrebene på PMF i Irak og Saudi-Arabiens forsøg på at stoppe Trump.",
+   "misses": 40,
+   "wrong": 26
+  },
+  {
+   "at": "2027-01-01T04:39:27+00:00",
+   "verdict": "Radaren fangede de store spor (Irans krigsberedskab, Hormuz-minerne, Hizbollah-protesterne, Cuba og UNIFIL), men Live havde igen dubletter, analyser, eksperter, årsbilleder, en leder og QudsN-enkeltlinjer. Tungest af det oversete: USA's næste trin mod Cuba (den antikommunistiske lov, underretningen af Kongressen), Trumps årsskiftelove (Porcupine-loven om Taiwan, Østmiddelhavsloven, kobbertolden), Xis linjer om topmødet med Trump og Putin og om Taiwan og Kinas og Ruslands svar på USA.",
+   "misses": 40,
+   "wrong": 23
+  },
+  {
+   "at": "2026-12-31T04:37:48+00:00",
+   "verdict": "Radaren fangede våbenhvilen og fangeudvekslingen, Tyrkiets S-400-skridt og Houthi-angrebene, men Live havde igen dubletter af Trump–Putin-samtalen, kommentarer, årsoversigter og QudsN-enkeltlinjer. Tungest af det oversete: Netanyahus nægtelse af at forlade embedsboligen (14 medier), Putins nej til Italien og Polen ved forhandlingerne, fire faste rådsmedlemmer mod USA om Cuba, Xi til G20 i Miami, Irans syv Hormuz-betingelser og Kataib Hizbollahs indlemmelse i PMF.",
+   "misses": 40,
+   "wrong": 18
+  },
+  {
+   "at": "2026-12-30T04:38:15+00:00",
+   "verdict": "Radaren fangede USA's angreb på Cuba og stormagternes svar, men Live fyldtes igen af småstaters reaktioner, eksperter, satellitbilleder, væddemål, lufthavnsforsinkelser og QudsN-enkeltlinjer, mens de politiske skridt lå ude. Tungest af det oversete: Ruslands nej til forlænget våbenhvile, fangeudvekslingen og Lavrovs krav til NATO i stykker, Kims løfte om flere atomvåben, Pentagons Kina-rapport og Wang Yis linje om USA, USA's minefartøjsangreb i Hormuz, Italiens stop for militærhjælp til Ukraine og Frankrigs og Storbritanniens brud med USA i FN.",
+   "misses": 40,
+   "wrong": 26
+  },
+  {
+   "at": "2026-12-29T04:36:13+00:00",
+   "verdict": "Radaren fangede USA's angreb på Cuba bredt, men Live fyldtes af fakta-bokse, eksperter, reportager og reaktioner på det, mens de politiske næste trin lå ude: Trump udelukker ikke regimeskifte, presset på Cubas ledere i eksil og Kongressens krigsbeføjelser. Tungest af det oversete i øvrigt: Kinas varslede modforanstaltninger mod chiploven, Lavrovs nej til en permanent våbenhvile, Sudans brud med Etiopien, Iraks opgør med Kataib Hizbollah og Kurdistans lufthavne, Syriens nej til Abraham-aftalerne og præsidentvalget i Serbien.",
+   "misses": 39,
+   "wrong": 19
+  },
+  {
+   "at": "2026-12-28T04:37:26+00:00",
+   "verdict": "Radaren fangede hovedsporene (Hizbollah-lederens drab, Houthi-angrebene på Saudi-Arabien, Hormuz-minerne, Cuba og USA's bud om direkte samtaler med Iran), men Live havde igen QudsN-enkeltlinjer, danske kommentarer, analyser og dubletter. Tungest af det oversete: Putins G20-tale, Kinas afsluttede undersøgelser af USA's handelsbarrierer, Kataib Hizbollahs tilbagetrækning, Trumps skridt mod somaliske pengeoverførsler, Sudan–Etiopien-krisen og Colombias ambassade i Jerusalem.",
+   "misses": 40,
+   "wrong": 21
+  },
+  {
+   "at": "2026-12-27T04:38:04+00:00",
+   "verdict": "Radaren fangede hovedsporene (Hizbollahs stabschef, Houthi-angrebene på Saudi-Arabien, Hormuz-minerne, Cuba-opmarchen, Irak mod Kataib Hizbollah), men Live havde igen dubletter, QudsN-enkeltlinjer og danske kommentarer. Tungest af det oversete: allieredes modstand mod USA's chipkontrol, Sydkoreas atomubåd, Rusland-invitationen til G20, USA's frist for somaliske flygtninge og magtskifter i Libyen, Bahrain og Etiopien.",
+   "misses": 40,
+   "wrong": 25
+  },
+  {
+   "at": "2026-12-26T04:37:13+00:00",
+   "verdict": "Radaren fangede hovedsporene (Finland-missilet, våbenhvilens ophør, Kuwait-angrebet, Trump og Cuba), men Live havde igen mange versioner af våbenhvilen, kommentarer, julereportager og QudsN-linjer. Tungest af det oversete: Trumps underskrift af chiploven og Kinas trussel (kun på arabisk), Irans terrorstempling af Australiens flåde (11 medier), tankskibene ved Hormuz, Kinas interesse for Gaza og Kinas støtte til Cuba.",
+   "misses": 40,
+   "wrong": 26
+  },
+  {
+   "at": "2026-12-25T04:38:02+00:00",
+   "verdict": "Radaren fangede hovedsporene (julevåbenhvilen, chiploven, Hizbollah-protesterne, S-400), men Live havde igen QudsN-enkeltlinjer, analyser, julereportager og dubletter. Tungest af det oversete: Trumps udmelding om militæraktion mod Cuba (18 medier under linjen), et muligt begrænset angreb på Iran, USA's hemmelige kanal til Taleban, F-35 til Tyrkiet, Patriot-salget via NATO, Japans rekordbetaling for amerikanske tropper og britiske overvejelser om EU.",
+   "misses": 40,
+   "wrong": 30
+  },
+  {
+   "at": "2026-12-24T04:38:05+00:00",
+   "verdict": "Radaren fangede hovedsporene (Trump–Eisenkot, julevåbenhvilen i Ukraine, Hormuz-minerne, USA–Kina-våbenhvilen, Hizbollah-protesterne), men Live havde igen dubletter, analyser, QudsN-enkeltlinjer og danske kriminalsager. Tungest af det oversete: Trumps advarsel om handelskrig over chiploven og et muligt møde med Kim under Kina-rejsen, Centcoms aktion mod et skib ved Iran-blokaden, Irans angreb på et qatarsk LNG-skib og tankskibene ud for Basra, europæiske og amerikanske skridt om baser og garantier (Polen, Belgien, Bundeswehr) og Golfstaternes våbenspor mod Kina, Tyrkiet og Frankrig.",
+   "misses": 39,
+   "wrong": 14
+  },
+  {
+   "at": "2026-12-23T04:38:46+00:00",
+   "verdict": "Radaren fangede hovedsporene (Trump–Eisenkot, Irans trusler efter Dhi Qar-angrebet, chiploven, Kushners ultimatum, Serbien), men Live havde igen mange versioner af samme møde, korrespondent-forhåndsomtaler, kommentarer og QudsN-enkeltlinjer. Tungest af det oversete: Kuwaits advarsel om Irans angreb på amerikanske baser (10 medier under linjen), Senatets Rusland-sanktionslov, Kinas strid med USA om Latinamerika og kinesiske biler, USA's deaktivering af et skib ved Iran-blokaden og Europas nej til Kushners ultimatum.",
+   "misses": 40,
+   "wrong": 27
+  },
+  {
+   "at": "2026-12-22T04:38:47+00:00",
+   "verdict": "Radaren fangede hovedsporene (Iran og Kuwait, Hormuz, Eisenkot hos Trump, chiploven, Haftars søn), men Live havde igen dubletter – fire versioner af terrorbrand-dommen –, QudsN-enkeltlinjer og kommentarer. Tungest af det oversete: Trumps advarsel om troppetilbagetrækning fra Sydkorea, Kushners plan om russisk gas via Ukraine, USA's ultimatum til Europa om en aftale med Putin, det amerikanske droneangreb i Irak og tiltalen mod Libanons tidligere præsident Aoun.",
+   "misses": 40,
+   "wrong": 21
+  },
+  {
+   "at": "2026-12-21T04:37:40+00:00",
+   "verdict": "Radaren fangede hovedsporene (Hizbollah-protesterne i Beirut, Krimbroen, Hormuz-minerne, Cuba og eksplosionen i Serbien), men Live var igen fyldt med QudsN-enkeltlinjer, dubletter, en dansk kriminalsag og analyser. Tungest af det oversete: Senatets nej til forsvarsloven og nye chipgrænser for Kina, oppositionen i Kongressen mod våbensalget til “israel”, USA's strammere blokade af Iran og begrænsning af Libyens valutareserver, Trump–Eisenkot-topmødet, regeringskriser i Malaysia, Spanien, Bangladesh og Somalia samt Katz' og en emiratisk generals afsløringer om angreb på Iran.",
+   "misses": 40,
+   "wrong": 17
+  },
+  {
+   "at": "2026-12-20T04:38:05+00:00",
+   "verdict": "Radaren fangede hovedsporene (Hormuz, protesterne mod den nye “israelske” regering, våbensalget til “israel”, Cuba), men Live var igen fyldt med QudsN-enkeltlinjer, dubletter og analyser. Tungest af det oversete: Trump og Bessent om chips og Taiwan, en russisk atomlinje, Trumps nye Mellemøst-kurs med Eisenkot, UNRWA-sanktioner, en NATO-lignende Golfalliance, Irans atomsag til Sikkerhedsrådet og Frankrigs normalisering med “israel”.",
+   "misses": 40,
+   "wrong": 30
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "updated": "2027-01-02T04:37:39+00:00",
+ "items": {},
+ "titles": {
+  "cef09b2eb0288780": {
+   "title": "Rusland og Ukraine udveksler krigsfanger i denne uge, siger russisk parlamentsmedlem",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "1548a662ed021c9c",
+    "304473f4b3695f59",
+    "500ee39569266de5",
+    "532155888f83eba9",
+    "6e7b770350db90dc",
+    "85748be1836d1008",
+    "89caa9685c6a9f0e",
+    "9192af21b5f19222",
+    "95b6d73f6cc817ef",
+    "a3362c96d78c75ec",
+    "e8d524d740e43ff0",
+    "ea507bcf8e45a979",
+    "f0f56dc42d97ca3b"
+   ]
+  },
+  "b1aec0c12692415f": {
+   "title": "Lavrov: Ruslands europæiske sikkerhedsforslag fra 2021 gælder stadig",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "5f93f56b9ad693a6",
+    "94cd377706176ba9",
+    "e5851a232132eb07"
+   ]
+  },
+  "c3d2380fb3c10767": {
+   "title": "Nordkoreas leder Kim lover at udvide atomarsenalet og fordømmer USA's angreb på Cuba",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "3d6d0421a776b855",
+    "8462dbcd7318ef55",
+    "aad37f03d2caeceb",
+    "e4c6ee665d21fb80"
+   ]
+  },
+  "9920768309f9e91a": {
+   "title": "Rusland håber på at genoptage dialogen med USA om våbenkontrol",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "90cd30d852d0cf35": {
+   "title": "Skærpede amerikanske chipgrænser sætter handelsvåbenhvilen mellem USA og Kina på prøve",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "c1e29c4203ce92fd": {
+   "title": "Pentagon-rapport advarer om Kinas voksende militære styrke og øget pres omkring Taiwan",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "e7f8f1b1dbccb95b": {
+   "title": "Kinas udenrigsminister Wang Yi kalder årets forhold til USA historisk",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "41da771d6fe3f474",
+    "566efdac390726c4",
+    "6a6e380fde2ce99d",
+    "7d7cedbe4089a0d9"
+   ]
+  },
+  "6aee5f700e9aa04a": {
+   "title": "Rapport: Trump overvejer alvorligt at genoptage krigen mod Iran",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "3def1d11be01f105",
+    "a6344517a300bb99"
+   ]
+  },
+  "39147cd4b9ff161d": {
+   "title": "USA ødelægger mistænkt iransk minefartøj i Hormuzstrædet",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "0b64d4d1b1793ead": {
+   "title": "USA's ambassader i Kuwait, Bahrain og Saudi-Arabien advarer om øget trussel fra Iran og houthierne",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "8ae700aa813ce97d": {
+   "title": "USA's FN-ambassadør Waltz: Præsidenten vil ikke lade Cubas styre blive som houthierne",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "49df478346adfadb",
+    "6f569954f1f6b1b8",
+    "70955c46c1453d40",
+    "7cfadc176bdf0c97",
+    "7edebe68729ce689",
+    "7ff1b1b50d3a3b8b",
+    "820d4e39cffccef6",
+    "a1ced4c375a8b043",
+    "c4048f0db7374934",
+    "d1c6c882706c4993",
+    "e2f3c1069c58d00d",
+    "f23e6559f8b55d63",
+    "f80798e726f97595"
+   ]
+  },
+  "ae604bbb28581e16": {
+   "title": "Trump kan hæve tolden på canadiske biler og bildele til 50 procent 1. januar",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "ec0820fddb175ab2": {
+   "title": "Trump: Grønland er vores",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "70f2cc645ed074f4": {
+   "title": "Rapport: Washington vil samle “israel” og Syrien til topmøde i januar",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "3cf87782523857b9": {
+   "title": "Irans interne splid vokser, mens reformister mødes med USA's udsending",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "f6f1ee1c2485db23": {
+   "title": "Hemmelig undersøgelse finder store amerikanske militære mangler i krigen mod Iran",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "6aac2a1d9809bd77": {
+   "title": "Italien venter med militærhjælp til Ukraine til efter valget i 2027",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "283ffd73d38d9888": {
+   "title": "Frankrig og Storbritannien bryder med USA i FN om angrebene på Cuba",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "5949e156072e155a": {
+   "title": "Polens premierminister anklager Rusland for at ville splitte NATO og vil sende dronebeviser til Kreml",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "7e58c7516fc4afb0": {
+   "title": "Bangladesh udtrykker bekymring over Indiens mulige rolle i Sheikh Hasinas forsøg på at vende hjem",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "205c5b6b587132d2",
+    "6fe2f056b0a2f6ff",
+    "7a38b7663c57caf0",
+    "809ca948f11aee91",
+    "f137115df1e72405"
+   ]
+  },
+  "8c7bcc30a9ede09a": {
+   "title": "Iran øger våben og penge til irakiske militser, der presses af regeringen i Bagdad",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "20626231afed6154",
+    "953e6e94927e8bd5",
+    "a74cf8758238518c",
+    "ad88b8b7c2de9f2d",
+    "f65e7e57d67ba459"
+   ]
+  },
+  "3f1b02fd121d60ed": {
+   "title": "Iraks premierminister mødes med Kataib Hizbollahs leder for at afværge opgør med regeringen",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "5192f823a3ee0a2a",
+    "596a0e6e9404cdfd"
+   ]
+  },
+  "e0a6c5e92c2a85dc": {
+   "title": "Hizbollah har genopbygget sig med våben fra det væltede Assad-styre i Syrien",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "2f5b3865c78a555a",
+    "31c057715671b4a6",
+    "812b37f08537fa6c",
+    "983b2b0832df8334",
+    "cae291e8640111b8",
+    "dbd9852232e524e2"
+   ]
+  },
+  "2093fee648f578f1": {
+   "title": "Sydkoreas parlament godkender udvidet flådemission ved Hormuzstrædet",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "2e1dc024f36e9169",
+    "6631b188e933da49",
+    "81e3364d551a3898",
+    "902d9a62cadf8632",
+    "9ee8781cc9e244f4",
+    "d88ebc70979bc723",
+    "dc9efd9b8d9c6e45",
+    "eae9e68529b78cf2"
+   ]
+  },
+  "e63b999d9cddf6d2": {
+   "title": "Qatarsk LNG-tankskib ramt af ukendte objekter i Hormuzstrædet, besætningen uskadt",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "617ad54c0b8a5c7f": {
+   "title": "Pakistan lukker grænseovergange til Iran og indfører bankrestriktioner",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "5974b33d04eaa940"
+   ]
+  },
+  "703f70d569343d1e": {
+   "title": "Houthierne: Saudiske luftangreb dræber 28 i Mokha i Yemen",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "14fd9174e528f141",
+    "5d47d988c395096b",
+    "857de47e09fb16f2",
+    "a34c4bc4a11e3140"
+   ]
+  },
+  "3b1110de14f96912": {
+   "title": "Houthierne opfordrer til evakuering af alle saudiske havne ved Det Røde Hav",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "a0f7edf9948a3465"
+   ]
+  },
+  "65b73e319d3ded58": {
+   "title": "Eksplosioner meldt nær etiopisk militærbase under spændingerne med Sudan",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "b92853ad74d6496f",
+    "d86dcdfb56b1478a",
+    "dc7d36913ea3e817"
+   ]
+  },
+  "62c34fbdc0fb8902": {
+   "title": "Rusland og Kina blokerer FN-erklæring om RSF-angreb i Sudan, siger kilde",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "535f0b6353e41e6e"
+   ]
+  },
+  "1d4ec3597f7c2bd5": {
+   "title": "Gazanere frygter nyt blodbad, efter at “israel” har sat Hamas en frist for afvæbning",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "3a97e6a0d8105e70"
+   ]
+  },
+  "40819eb9951aaf6c": {
+   "title": "Planråd i “israel” behandler 427 nye bosætterboliger på den besatte Vestbred",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "4ea7bd574134d128": {
+   "title": "Eisenkot forbereder første besøg i Abu Dhabi, mens “israel” og Emiraterne vil uddybe båndene",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "0f54b7375e02080b": {
+   "title": "“israelske” styrker lukker islamisk velgørenhedsskole i al-Shuyukh ved Hebron",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "a8d8780a8fbe4016",
+    "c2819622012b2575"
+   ]
+  },
+  "0481659f5d5f02d7": {
+   "title": "Muslimsk menighed i tysk by mister sit bedested efter AfD-initiativ",
+   "at": "2026-12-30T04:38:15+00:00",
+   "members": [
+    "694e17c289309931",
+    "aa4ab9093b77c049",
+    "fc9e43dd714f6d0a"
+   ]
+  },
+  "9c0a3c977b3ec67e": {
+   "title": "Tyrkiske sikkerhedsstyrker raider islamiske foreninger og fonde i Bursa med terroranklager",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "781766e7bb97cf38": {
+   "title": "Hadforbrydelser mod muslimer og sikher i USA når højeste niveau i år",
+   "at": "2026-12-30T04:38:15+00:00"
+  },
+  "4711a6b65f6568e1": {
+   "title": "Putin afviser ifølge FT at lade Italien og Polen deltage i fredsforhandlingerne om Ukraine",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "2d9cc3c166c5b012": {
+   "title": "Fire af Sikkerhedsrådets permanente medlemmer modsætter sig USA's angreb på Cuba",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "c39831e98c59e426"
+   ]
+  },
+  "446ada8359f24eee": {
+   "title": "Kina bekræfter, at Xi Jinping deltager i G20-topmødet i Miami",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "1c19a428b61fa1a1": {
+   "title": "Kina beskylder Taiwan for at forråde egne interesser i striden om USA's chiplov",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "b61c8964a4f45ede"
+   ]
+  },
+  "e1f30a970fe521aa": {
+   "title": "USA: Fremskridt med Tyrkiet om S-400 baner vej for fornyet F-35-samarbejde",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "1e5e186fd18025a4",
+    "6e63e6f4ab20cfe8"
+   ]
+  },
+  "724c83f91c8916b0": {
+   "title": "USA forbeholder sig ret til at gengælde angreb i rummet i ny rumsikkerhedsstrategi",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "2d273b447cb4ad27": {
+   "title": "Trump underretter formelt Kongressen om angrebene på cubansk flådeværft",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "48d85df0dfec17d0",
+    "c0ce21a4005925ba",
+    "dd4fda97eaa34d15"
+   ]
+  },
+  "a4c180e06e227c64": {
+   "title": "USA og 14 lande i Shield of the Americas underskriver fælles erklæring om Cuba",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "01dc3daff1573181": {
+   "title": "Rubio: USA søger demokratisk forandring i Cuba",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "44d4f4baf6fe2edf": {
+   "title": "Demokrater i Repræsentanternes Hus stemmer i næste uge om resolution om krigsbeføjelser over for Cuba",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "560c65b839139fbc",
+    "a48d02f070e252c5",
+    "d49abb674d1be177"
+   ]
+  },
+  "0aba3670409140c8": {
+   "title": "USA's finansministerium indfører sanktioner mod 319 mål med forbindelse til Iran",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "8f82cf95898893ee"
+   ]
+  },
+  "c39afaa55dfb5a20": {
+   "title": "USA's finansministerium: Iran har ikke kunnet laste råolie på skibe siden august",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "f1a25dd4603fbf59": {
+   "title": "Iran udelukker forhandlinger med USA, før syv betingelser for Hormuzstrædet er opfyldt",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "53c3f6ec3b647948": {
+   "title": "“israel” overvejer ifølge kilder delvis tilbagetrækning fra Syrien mod en sikkerhedsaftale",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "4a333472563a11f7",
+    "efa8fe7b4fa9529a"
+   ]
+  },
+  "c94ddc0e0d28727a": {
+   "title": "NATO-general: Rusland vil sende op til 4.000 flere soldater til Kaliningrad",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "754f295b8e819465"
+   ]
+  },
+  "b478adf8c9bf3a19": {
+   "title": "Fransk general bakker op om at skyde russiske missiler ned over Ukraine, hvis de truer NATO-lande",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "325b6eb620f033e4",
+    "4d5b5fd6a309bcdf"
+   ]
+  },
+  "22680ddc74a14a16": {
+   "title": "Irak meddeler, at Kataib Hizbollah indlemmes i Folkemobiliseringsstyrkerne",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "04ae19f71950ca4c",
+    "131ba3f162901be7",
+    "a5ab4cf58b88a8be"
+   ]
+  },
+  "5e70e26b3050d9a9": {
+   "title": "Irak lukker tre grænseovergange i Kurdistan-regionen",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "bac9687f1da040af": {
+   "title": "Bangladesh slår ned på sikkerheden efter Sheikh Hasinas mislykkede hjemkomst fra Indien",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "3acdb7c42d7278d4",
+    "402b833e593525d0"
+   ]
+  },
+  "7fe9ed5b06b8188e": {
+   "title": "Al-Konis opfordring til at gøre Saddam Haftar til Libyens præsident uddyber splittelsen",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "42ab27308befdc1b": {
+   "title": "Spaniens konge indstiller højrefløjens leder til afstemning om posten som premierminister",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "3cabd293bc5223a7"
+   ]
+  },
+  "a82ce7bdd0ff747c": {
+   "title": "Officiel enighed om at indstille Barghouti til det palæstinensiske præsidentembede, siger kilde",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "affdca084db028d1": {
+   "title": "Iran navngiver anden videnskabsmand dræbt ved formodet “israelsk” drab nær Teheran",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "66458ecfd445fb4c": {
+   "title": "Protest i Istanbul mod tyrkiske sikkerhedsstyrkers razziaer mod islamiske foreninger og velgørenhed",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "05f4236df9797224": {
+   "title": "Frankrig vil kræve midler tilbage fra ni institutioner mistænkt for bånd til Det Muslimske Broderskab",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "1e434c1ae5f12ac2": {
+   "title": "ICE forbereder landsdækkende anholdelser af somaliske flygtninge efter direktiv fra Rubio",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "e1c8c4b40e831746": {
+   "title": "“israels” udenrigsminister kalder ambassadøren i Emiraterne hjem over »alvorligt tillidsproblem«",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "e2e1b8c984fda1d1"
+   ]
+  },
+  "d548170c93e36da2": {
+   "title": "Maldivernes præsident underskriver lov, der forbyder indrejse med “israelske” pas",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "91ef7fb0a0d01b7a": {
+   "title": "UNIFIL afslutter sit mandat i Libanon og begynder et års tilbagetrækning",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "4856f35845a6fba9",
+    "cd78657f6d49c97a",
+    "e414d5883d1d82b1"
+   ]
+  },
+  "1a45aaad88106a0b": {
+   "title": "Sudan fremlægger beviser for FN om droneangreb fra Etiopien",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "09c8dede847eb306",
+    "105ecf29fa77ebed",
+    "1cd99ec372809787",
+    "1e78642ee1698f70",
+    "2349d07852becc32",
+    "2a46268d6c613d98",
+    "357eace9a9cd3f8e",
+    "4db7f49dad3bbe9b",
+    "58f774a2498eed3d",
+    "658b4f9c3b846f18",
+    "6819136bc1f2d3e3",
+    "6ad0457747e4c92a",
+    "71012e81243c18c3",
+    "72fc938a61c8eb9f",
+    "736edf339e619752",
+    "7a0274829f0f3d46",
+    "7ba1af61a257a6d6",
+    "7f9b63276c4f8a96",
+    "83bf7fcbf2287113",
+    "8cdfcea154334710",
+    "a1580ab386439def",
+    "b1f55fe6320f9c1d",
+    "b2a990eb95c50aa8",
+    "b3288dcceda7dd17",
+    "c3ddddc57525da82",
+    "d008ab33ae87defc",
+    "da998fbec077b533",
+    "db718698019451d4",
+    "dc9874816989d7e6",
+    "dfe19f8d8c8546af",
+    "e1f8e3242e596e41",
+    "fdc123b212e30731"
+   ]
+  },
+  "a959e7f3b3fba341": {
+   "title": "“israel” giver ifølge Haaretz Hamas tre måneder til at opløse Rafah-brigaden og forbereder at genoptage krigen i Gaza",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "82f50b15db0a9259": {
+   "title": "Palæstinensiske fraktioner afviser »selektive« betingelser for våbenhvilen i Gaza",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "94d010414327ecaf": {
+   "title": "“israel” udvider militær kontrol over 65.464 dunam palæstinensisk jord med ti militærordrer",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "604a8250de9974f7"
+   ]
+  },
+  "ff39e3ab06b987e9": {
+   "title": "Syrien modtager ligene af seks mænd dræbt af “israel” nær Golanhøjderne",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "05e096dd542eb1ae",
+    "93aa74d7ee92cc76",
+    "d55ad454e8c4c7e1",
+    "e91049cca219043c",
+    "f8c004a6d8267d31"
+   ]
+  },
+  "60e03000106a0d9c": {
+   "title": "Al Mayadeen: Saudiske fly har udført 244 luft- og missilangreb på Yemen på et døgn",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "577b19775c41914b",
+    "fcea4128ec89b3e3"
+   ]
+  },
+  "d2fb246ee324db1e": {
+   "title": "Saudi-Arabien udsender kort advarsel for Riyadh efter houthiernes trussel mod et handelstårn",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "1b76bfde96a0f17f",
+    "421f9b75d333c63c"
+   ]
+  },
+  "c1737077283b8860": {
+   "title": "Én dræbt og snesevis såret i houthi-missilangreb på Taiz, siger lokale myndigheder",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "8361c7c97989c6a8": {
+   "title": "Emiraterne stiller omansk andenpilot på FlyDubai-fly mod “israel” for retten for terror",
+   "at": "2026-12-31T04:37:48+00:00",
+   "members": [
+    "32ab5fefc053c704",
+    "3ca2d481a695df54",
+    "45462464660629d3",
+    "49f12f246b69c04a",
+    "65c996dd0843c43a",
+    "7a65aa1b1c6ca938",
+    "8902d1ca19bec6be",
+    "8eca936e1000cdf1",
+    "d1527b3e56b1c39a",
+    "d722ac8543c82d4a",
+    "d789bbf1402fb06b",
+    "e0846dd7297326d2",
+    "e7438446135f97bc",
+    "f26a602f41f8bbc7"
+   ]
+  },
+  "1ed6321c58448980": {
+   "title": "Russisk jetdrone flyver igen ind i Moldova under angreb på Ukraine",
+   "at": "2026-12-31T04:37:48+00:00"
+  },
+  "7719453b97bd9182": {
+   "title": "Trump tager antikommunistisk lov fra 1954 i brug mod forbindelser til Cuba",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "21155b30e4d6ae1a",
+    "51fc88c23e2b5eb0",
+    "75bea70008d1f0bb",
+    "796c13703bd7f660",
+    "8e87d0be08f001ae",
+    "8f5fa39725711d91"
+   ]
+  },
+  "f5f847a2140153be": {
+   "title": "Trump underretter formelt Kongressen om angrebene på Cuba og kalder dem »begrænsede«",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "1874a98a94db4fbc": {
+   "title": "Trump: Jeg forventer, at Castro-familien forlader Cuba",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "6a9c3ed10e9f042e": {
+   "title": "Cubas viceudenrigsminister: Cuba er åben for dialog med USA trods bruddet",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "5b13b8713d76ef3b": {
+   "title": "Trump underskriver Porcupine-loven, der letter allieredes våbenoverførsler til Taiwan",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "6f076b13992c26c6": {
+   "title": "Kina anklager USA for at bruge handel som våben efter forbud mod kinesiske biler",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "9896fa48de290073": {
+   "title": "Xi: Topmødet med Trump og Putin og fredserklæringen har fremmet global stabilitet",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "1143ec693d835595",
+    "af5f2d9a6b246075",
+    "bf64adddbd0c79dc",
+    "d4229bd94e05cf5c"
+   ]
+  },
+  "2d18b6f2b474b9c0": {
+   "title": "Xi i nytårstale: Kina ønsker »genforening« med Taiwan",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "2616cc122896c85f",
+    "3a89970e9fe87604",
+    "766efcc77905eb2f",
+    "83d169655c1b9203",
+    "87a8158abe55e502"
+   ]
+  },
+  "dc8eb25d8b94d535": {
+   "title": "Rusland anklager USA for at søge militær dominans i rummet og kræver forbud mod rumvåben",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "4578a5b0ccd56807",
+    "f1627c407168bc63",
+    "fc3b78e2a1bfae89"
+   ]
+  },
+  "037136dc97d09443": {
+   "title": "USA's Europakommando hjælper med at overvåge våbenhvilen mellem Ukraine og Rusland",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "0cc130717f645402": {
+   "title": "Ukraines udenrigsminister: Valg i Ukraine må ikke indgå i forhandlingerne mellem USA og Rusland",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "03e62e8bfdbc43d1": {
+   "title": "“israel” søger klarhed over USA's midler til missilforsvar efter Trumps stop for militærhjælpen",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "64fd5e24d96767c9": {
+   "title": "Trump udpeger miljøchef Lee Zeldin til fungerende FN-ambassadør",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "171851ca5dd05f21",
+    "32c64d9810f55ef2",
+    "3543074517e938d1",
+    "42c5341c6fbfad3b",
+    "565f46daf3a0bcec",
+    "6082a2238735fa5e",
+    "647a591401b88a26",
+    "73f2c95e4ad0dee1",
+    "77667beb587055b2",
+    "957f2a58e4e25a4e",
+    "adb8c6a36af926e9",
+    "b1ff2501edfc2a10"
+   ]
+  },
+  "63c296a197444e58": {
+   "title": "USA forlader officielt UNESCO for tredje gang med henvisning til Palæstinas medlemskab",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "360fadb785239282"
+   ]
+  },
+  "2a39b7530b970c0f": {
+   "title": "Trump underskriver lov om tættere bånd til Grækenland, Cypern, “israel” og Egypten",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "189cef34bf939c00": {
+   "title": "Trump indfører 15 procent told på import af kobber til USA",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "873b0d0f7a0ca53e",
+    "fd6badb6a13f3ec7"
+   ]
+  },
+  "abb269f631f7e50a": {
+   "title": "Centcom: 4.500 soldater på hangarskibet George H.W. Bush håndhæver blokaden af Iran i Det Arabiske Hav",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "0896f1ed03db8503": {
+   "title": "Centcom: USA beslaglagde iranske kryptoaktiver for næsten 475 mio. dollar i 2026",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "534cb381d49c6637",
+    "719274d305dfcffd",
+    "b858186f1597a0a2"
+   ]
+  },
+  "e60ee3892d135186": {
+   "title": "USA opfordrer til våbenhvile i Sudan, mens Emiraterne trækker sig fra Quad-gruppen",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "6c5ee0c0374f4ade": {
+   "title": "Trumps udsending Kushner ventes i “israel” i næste uge til Gaza-forhandlinger",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "b206d5d8b60cb5d2"
+   ]
+  },
+  "3e08a0d76cacf03f": {
+   "title": "Syriens præsident vil genoptage sikkerhedsforhandlinger med “israel”",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "18dc8c68239b45e6": {
+   "title": "“israelske” styrker trænger ind i det sydlige Syrien og opretter checkpoint i Quneitra",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "315c57308564742c",
+    "4912ebe09f59fe10",
+    "b5350c689b504cba"
+   ]
+  },
+  "4814d5726fbde4b2": {
+   "title": "FN's mission i Vestsahara, MINURSO, slutter efter 35 år efter russisk og amerikansk veto",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "54e5e7f2349120c7": {
+   "title": "Kilde: Abbas vil udstede dekreter om fremrykket parlamentsvalg og magtoverdragelse",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "d3daa49bac2465e0": {
+   "title": "Styrker loyale over for delstatens tidligere præsident tager kontrol med den somaliske by Baidoa",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "026ab7ddcd9e4c36": {
+   "title": "Iran: Forskere er blevet myrdet af “israel”",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "4ef80c1b1e81cae6"
+   ]
+  },
+  "4b37a09d8f038906": {
+   "title": "Iraks premierminister: Fire væbnede grupper lover at lægge deres våben under statens kontrol",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "92c5901103df4ae9"
+   ]
+  },
+  "07fd4784c54e365b": {
+   "title": "Bred støtte i Libanons parlament til statens monopol på våben",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "6a48fff25bed9d55": {
+   "title": "Plan for Sydlibanon omfatter nødhjælp og udsendelse af en multinational styrke",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "a9f766fb583b119f": {
+   "title": "Kina fjerner uigurisk sprogs ligestilling med mandarin i Xinjiang fra 1. januar",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "9fc18963f2acb679": {
+   "title": "Tyrkiets forfatningsdomstol får for første gang et medlem, der bærer tørklæde",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "7205cbc5c81fd5f4": {
+   "title": "Titusinder af arabiske Mahamid-nomader flygter fra Niger forud for juntaens udvisningsordre",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "d62984e01c690be8": {
+   "title": "Iran vil være vært for regionalt topmøde med Egypten og Saudi-Arabien blandt de ventede deltagere",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "29348b78173311c9",
+    "33bd89e008ea300e",
+    "3f27ba606945aee8",
+    "43a36ed2df816dda",
+    "7f3ee0fe3f067d42",
+    "cb8d58c690c15c0a"
+   ]
+  },
+  "5877bd7cf0307fef": {
+   "title": "Sudans FN-ambassadør opfordrer FN til at handle mod påståede angreb fra Etiopien",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "ba2d34f4b039bb3b": {
+   "title": "Rapport: Ukrainske styrker hjalp RSF med at indtage el-Fasher i Sudan",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "90dd177b8df853bc",
+    "ed299bd5ba554a11"
+   ]
+  },
+  "dd31c0a534dc800a": {
+   "title": "Estisk minister: Rusland genopretter flyvepladser fra Anden Verdenskrig nær grænsen til Estland",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "1532cb08082872d9",
+    "367353b6edab771f",
+    "3ed3c292ac335f4d",
+    "f045bb254ff53c2a"
+   ]
+  },
+  "d37485c561ae0536": {
+   "title": "UKMTO: Tankskib ramt af uidentificeret projektil ud for Oman",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "7cf650697d85f97c"
+   ]
+  },
+  "52176f53f49f6d36": {
+   "title": "Seks dræbt og 12 såret i saudisk angreb på Yemens havn Al-Salif",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "10912b6190cfe944": {
+   "title": "Pakistan: 23 soldater og 45 militante dræbt i to provinser",
+   "at": "2027-01-01T04:39:27+00:00",
+   "members": [
+    "16f7530acd5c712d",
+    "66019d92ad79e6ae",
+    "6fb8caa3af11c360",
+    "ae531aad56d155a2",
+    "b1d5fe15d5ce2948",
+    "b69df4614b5bb824",
+    "d787d1817373652a",
+    "dfa30e84438b630c"
+   ]
+  },
+  "2df8410e0b0b1b73": {
+   "title": "PET aflyttede mistænkte i Aarhus forud for planlagte angreb på jødiske og pro-“israelske” mål",
+   "at": "2027-01-01T04:39:27+00:00"
+  },
+  "7b6b26edc2123f5f": {
+   "title": "Irans hær: Operation Fajr rettet mod amerikanske militærbaser i hele regionen",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "25a67888e58d07fe"
+   ]
+  },
+  "5331efd0265dcf51": {
+   "title": "Trump til New York Times: Jeg vil have sejr og har ingen aftale med Iran",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "0104f8db0d66e1ff",
+    "a6f5640ba71dabf3"
+   ]
+  },
+  "780f3eaeb40fe818": {
+   "title": "New York Times: Trumps embedsmænd skrev til Iran i december for at få direkte forhandlinger",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "85397031c17e0abc": {
+   "title": "USA presser muslimske mæglerlande til at droppe topmødet i Teheran søndag",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "1847300ff4ee1abb": {
+   "title": "Trump afklassificerer følsomme efterretninger om Iran",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "09e51031ee4f5d63"
+   ]
+  },
+  "4f5893bf409d34db": {
+   "title": "USA: 323 fartøjer omdirigeret og 17 sat ud af drift under flådeblokaden af Iran i 2026",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "d1777d7506fb737c"
+   ]
+  },
+  "b4f6cca08705db7e": {
+   "title": "Det Hvide Hus' stabschef: Iran har gjort en stor indsats for at dræbe amerikanske embedsmænd",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "940d6f92201063f9"
+   ]
+  },
+  "425bacc35fac8a2d": {
+   "title": "New York Times: Saudi-Arabiens de facto-leder forsøgte at stoppe Trumps nye angreb på Iran",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "e8b85b5f1b5727c7"
+   ]
+  },
+  "e4ed3e44a806cbc7": {
+   "title": "Trump truer Iran: Angreb på regionens energi vil blive besvaret mod Irans energi og infrastruktur",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "042453f6850998a8",
+    "2d65a4c6fb4033e6",
+    "54926b17a6480c8d",
+    "8ce2f8370bbd261f",
+    "98497c2777a56f7c",
+    "9865835d62dfa77e",
+    "a863445b4f25633b",
+    "e462438eb14c6c8b"
+   ]
+  },
+  "063598fb625f966c": {
+   "title": "Downing Street: Burnham bad Trump overveje alle alternativer til at genoptage krigen mod Iran",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "40efabec68641150"
+   ]
+  },
+  "975142c14badc3f4": {
+   "title": "Burnham og Eisenkot lover et tættere samarbejde mellem Storbritannien og “israel”",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "e6503fae46e67da8": {
+   "title": "Iran kræver hastemøde i FN's Sikkerhedsråd efter de amerikansk-“israelske” angreb",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "762e0303d08c0d9a": {
+   "title": "Irak melder om angreb på PMF's hovedkvarter og tre andre steder",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "1c8b9ca5c69d9d72",
+    "7422e6c93c2723ff"
+   ]
+  },
+  "f80535e37c9d2596": {
+   "title": "Clash Report: Iran-støttede styrker angriber USA's ambassade i Bagdad",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "40c5d96c896a38c7": {
+   "title": "Iran strammer kontrollen med Hormuzstrædet og advarer skibe mod uautoriserede ruter",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "22736a6d67410e26": {
+   "title": "Iran afviser at have sendt våben og droner til Cuba efter USA's krav",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "05a44d790d50f264",
+    "6b6587d43f50e84b",
+    "a136100275fdbcb3",
+    "c6a1abd2b6859d7d"
+   ]
+  },
+  "7beb3d46506732a9": {
+   "title": "USA stiller militærudstyr op til mulige nye angreb på Cuba",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "7e0bcc7d1c3fee4b",
+    "a880a69b22180b89"
+   ]
+  },
+  "f137dee4a3f44203": {
+   "title": "Axios: Justitsministeriet planlægger antikommunistisk Cuba-jagt centreret i Sydflorida",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "1daaf70be08918ca"
+   ]
+  },
+  "11746149cf66c904": {
+   "title": "USA forsvarer angrebet på Cuba i FN's Sikkerhedsråd – mødet ender uden handling",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "bda693d54527b700": {
+   "title": "Kina lover fortsat energibistand til Cuba",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "a7f23c75b1cc4fd7": {
+   "title": "Trump vil overveje at give Tyrkiet F-35-fly og siger, at USA vil ophæve sanktionerne",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "56ac824caf7ea824": {
+   "title": "USA's chipgrænser over for Kina bliver lov",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "1e0232eebcdce566": {
+   "title": "USA's Senat går med stort flertal videre med Graham-loven om sanktioner mod Rusland",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "267b01bbfb8166d6": {
+   "title": "Taipei afviser Trumps udsagn om, at Taiwan hører under Kina",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "544aa7d177b13013": {
+   "title": "Rusland vil tage højde for Frankrigs mulige brug af hollandske luftbaser til atomafskrækkelse",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "98dbca710702e651": {
+   "title": "“israelske” styrker skyder mod landbrugsjord og rykker frem med kampvogne i det sydøstlige Syrien",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "23844ff5e6ad06bb",
+    "309b3752c446108d",
+    "b3db078b4f62ee5a"
+   ]
+  },
+  "fb3773b141c9ff91": {
+   "title": "FN's fredsbevarende styrker begynder at trække sig ud af Sydlibanon efter næsten 50 år",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "335c0e5838f0dbc3",
+    "bff73eec801992e2"
+   ]
+  },
+  "b2e6f5001c51119d": {
+   "title": "USA gentager kravet om at opløse de væbnede grupper i Irak",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "706f1e5dd9ee4c92": {
+   "title": "Palæstinensisk vicepræsident kritiserer Fredsrådet for manglende resultater",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "879742a509237be6": {
+   "title": "Tyrkiet fængsler 18 efter nytårsrazziaer mod islamiske foreninger i Şanlıurfa",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "08bbb880b91f8ea1"
+   ]
+  },
+  "8ea23e7a10edfc47": {
+   "title": "Tyrkisk politi anholder Sumud- og Palæstina-aktivisten Hüseyin Kılıç for at 'opildne til had'",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "61a5cb04b22a06b7"
+   ]
+  },
+  "bd4e120ba6def0b3": {
+   "title": "Kina gør mandarin til første sprog i Xinjiang med nye regler for uighurisk",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "68511e9ae5fa2b97": {
+   "title": "Palæstina-protester i snesevis af byer i Marokko",
+   "at": "2027-01-02T04:37:39+00:00"
+  },
+  "3198ed6613e51133": {
+   "title": "Sudans Burhan: Vi har beviser for angreb fra Etiopien",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "d67849bb1029e25e"
+   ]
+  },
+  "bde3c853681e12e9": {
+   "title": "Pakistans hær advarer Taleban om gengældelse for at huse militante grupper",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "f81eb47bb9c97b24"
+   ]
+  },
+  "019d0098d4ed01af": {
+   "title": "Seks dræbt og 20 såret i Bangladesh efter Hasinas mislykkede forsøg på at vende hjem fra eksil",
+   "at": "2027-01-02T04:37:39+00:00",
+   "members": [
+    "425c640d04988149"
+   ]
+  },
+  "6eb771fb34a08d8e": {
+   "title": "Mike Waltz bliver pressesekretær i Det Hvide Hus",
+   "at": "2027-01-02T04:37:39+00:00"
+  }
+ }
+}
